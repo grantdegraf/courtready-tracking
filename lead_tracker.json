@@ -1,0 +1,309 @@
+{
+  "generated": "2026-04-15",
+  "killed": [
+    {
+      "email": "coz.elliot@dorsey.com",
+      "case": "Richmond Global Compass Fund v. Nascimento",
+      "reason": "Sent 3x",
+      "decision_date": "2026-03-26"
+    },
+    {
+      "email": "info@rosenbergllp.com",
+      "case": "Hildreth Real Estate v. Learned Hands Ct.",
+      "reason": "Sent 3x",
+      "decision_date": "2026-03-26"
+    },
+    {
+      "email": "charles@cuneolegal.com",
+      "case": "Deutsche Bank Natl. Trust Co. v Groder",
+      "reason": "Sent 2x",
+      "decision_date": "2026-03-25"
+    },
+    {
+      "email": "hectorlionellee@gmail.com",
+      "case": "Ankrom v. Williamson Flying Club, Inc.",
+      "reason": "Sent 2x",
+      "decision_date": "2026-03-27"
+    },
+    {
+      "email": "az@zipilaw.com",
+      "case": "Matter of Ment v. Onondaga County Comm.",
+      "reason": "Sent 2x",
+      "decision_date": "2026-03-20"
+    },
+    {
+      "email": "jmancuso@mancusobrightman.com",
+      "case": "Rochester Police Locust Club v. City of Rochester",
+      "reason": "Sent 2x + domain doesn't exist",
+      "decision_date": "2026-03-20"
+    },
+    {
+      "email": "troylaw@troypllc.com",
+      "case": "Jin Gang Huang v. Long Hing Kitchen, Inc.",
+      "reason": "Wrong side \u2014 Troy Law represents prevailing plaintiff; AD ruled in plaintiff's favor (reinstated complaint, granted default judgment). No defense-side motion-to-vacate pressure applies to this recipient.",
+      "decision_date": "2026-03-25",
+      "killed_at": "2026-04-17T07:48:55Z"
+    }
+  ],
+  "bounced": [
+    {
+      "email": "ecoz@bradley.com",
+      "case": "Sabre Oxidation Tech. v. Superior Plus Corp.",
+      "error": "550 Invalid Recipient",
+      "decision_date": "2026-03-26"
+    },
+    {
+      "email": "info@theconstrutionlaw.com",
+      "case": "Massa Constr. v. Clyde-Savannah Cent. Sch. Dist.",
+      "error": "NXDOMAIN - probable domain typo (missing 'c')",
+      "decision_date": "2026-03-20"
+    },
+    {
+      "email": "info@sage.law",
+      "case": "Lazarus Constr. Corp. v. Skyline Centro, LLC",
+      "error": "550 recipient address rejected",
+      "decision_date": "2026-03-27"
+    },
+    {
+      "email": "info@dagallp.com",
+      "case": "Schwartz v. Abbatine",
+      "error": "550 Exchange group policy - sender not authorized",
+      "decision_date": "2026-03-25"
+    }
+  ],
+  "delayed": [
+    {
+      "email": "mhiggins@edllp.com",
+      "case": "Wilsman v. Benderson Dev. Co., LLC",
+      "status": "Retrying, 4 more days as of Apr 14",
+      "decision_date": "2026-03-20"
+    }
+  ],
+  "sent_once": [
+    {
+      "email": "pchatzinoff@dantziglaw.com",
+      "case": "Breslin Brookhaven, LLC v Rose",
+      "tier": "HIGH",
+      "score": 75,
+      "decision_date": "2026-03-25",
+      "salutation": "Mr. Chatzinoff",
+      "sent_subject": "Breslin Brookhaven v. Rose",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "mfitzgerald@phillipslytle.com",
+      "case": "Matter of AL Asphalt Corp. v Town of Hamburg",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-20",
+      "salutation": "Mr. Fitzgerald",
+      "sent_subject": "Matter of AL Asphalt Corp. v Town of Hamburg \u2014 Filing Window Closing ~April 19",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-16",
+      "f2_note": "F2 sent on 2026-04-16 (prior manual send). Duplicate draft deleted 2026-04-17 without re-sending."
+    },
+    {
+      "email": "ljoseph@sjalegal.com",
+      "case": "Capicotto v. Western N.Y. Med. Mgt., LLC",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-20",
+      "salutation": "Ms. Joseph",
+      "sent_subject": "Capicotto v. Western N.Y. Med. Mgt., LLC \u2014 Filing Window Closing ~April 19",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "hendricks@rupppfalzgraf.com",
+      "case": "Big Moose Operations, LLC v. United Frontier Mut. Ins. Co.",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-20",
+      "salutation": "Mr. Hendricks",
+      "sent_subject": "Big Moose Operations, LLC v. United Frontier Mut. Ins. \u2014 Filing Window Closing ~April 19",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "lffesq@yahoo.com",
+      "case": "Zormati v. Citibank, N.A.",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-25",
+      "salutation": "Counsel",
+      "sent_subject": "Zormati v. Citibank, N.A. \u2014 Filing Window Closing ~April 24",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "michael@michaelkennedykarlsonlaw.com",
+      "case": "Branch Banking & Trust Co. v. Coote",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-31",
+      "salutation": "Mr. Karlson",
+      "sent_subject": "Branch Banking & Trust Co. v. Coote \u2014 Filing Window Closing ~April 30",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "arychik@katzrychik.com",
+      "case": "Daniello v. J.T. Magen & Co. Inc.",
+      "tier": "MEDIUM",
+      "score": 50,
+      "decision_date": "2026-03-31",
+      "salutation": "Mr. Rychik",
+      "sent_subject": "Daniello v. J.T. Magen & Co. Inc. \u2014 Filing Window Closing ~April 30",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "intake@jtnylaw.com",
+      "case": "American Tr. Ins. Co. v. Barakat PT PC",
+      "tier": "MEDIUM",
+      "score": 50,
+      "decision_date": "2026-03-25",
+      "salutation": "Mr. Kravchenko",
+      "sent_subject": "American Tr. Ins. Co. v. Barakat PT PC \u2014 Filing Window Closing ~April 24",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    },
+    {
+      "email": "bblack@nelsonmaddenblack.com",
+      "case": "Mendez v. Primitive Christian Church",
+      "tier": "MEDIUM",
+      "score": 65,
+      "decision_date": "2026-03-26",
+      "salutation": "Mr. Black",
+      "sent_subject": "Mendez v. Primitive Christian Church \u2014 Filing Window Closing ~April 25",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-16",
+      "f2_note": "F2 sent on 2026-04-16 (prior manual send). Duplicate draft deleted 2026-04-17 without re-sending."
+    },
+    {
+      "email": "dkleinmann@tarterkrinsky.com",
+      "case": "Yong Hong Xie v. Lan Chen",
+      "tier": "MEDIUM",
+      "score": 55,
+      "decision_date": "2026-03-25",
+      "salutation": "Mr. Kleinmann",
+      "sent_subject": "Yong Hong Xie v. Lan Chen \u2014 Filing Window Closing ~April 24",
+      "note": "Also received Extech Bldg. Materials email (different case, same recipient)",
+      "status": "SENT_TWICE",
+      "f2_sent_date": "2026-04-17"
+    }
+  ],
+  "never_sent": [],
+  "new_batch_draft_ready": [
+    {
+      "email": "lsemlies@wilsonelser.com",
+      "case": "Cacace v. Grandell Rehabilitation & Nursing Ctr., Inc.",
+      "tier": "HIGH",
+      "score": 65,
+      "decision_date": "2026-03-25",
+      "attorney": "Lori R. Semlies",
+      "firm": "Wilson Elser Moskowitz Edelman & Dicker LLP",
+      "email_confidence": "catch-all",
+      "draft_subject": "Cacace v. Grandell Rehabilitation \u2014 Possible CPLR 2221(d) Review",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "jchun@herrickfeinstein.com",
+      "case": "Stile v. C-Air Customhouse Brokers-Forwards, Inc.",
+      "tier": "HIGH",
+      "score": 65,
+      "decision_date": "2026-03-24",
+      "attorney": "John H. Chun",
+      "firm": "Herrick Feinstein LLP",
+      "email_confidence": "inconclusive-SMTP",
+      "draft_subject": "Stile v. C-Air \u2014 Discovery Exposure After Reversal",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "AASnyder@mdwcg.com",
+      "case": "Pichardo v. George Units LLC",
+      "tier": "MEDIUM",
+      "score": 55,
+      "decision_date": "2026-03-31",
+      "attorney": "Allison A. Snyder",
+      "firm": "Marshall Dennehey, P.C.",
+      "email_confidence": "confirmed",
+      "draft_subject": "Pichardo v. George Units LLC \u2014 Liability Reinstated on Remand",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "twong@wsatlaw.com",
+      "case": "Alvizurez v. North State Realty Associates LLC",
+      "tier": "MEDIUM",
+      "score": 55,
+      "decision_date": "2026-03-26",
+      "attorney": "Travis K. Wong",
+      "firm": "William Schwitzer & Associates, P.C.",
+      "email_confidence": "medium (wsatlaw.com domain confirmed; name from court filing)",
+      "draft_subject": "Alvizurez v. North State Realty \u2014 Possible CPLR 5602 Review",
+      "note": "TARGET IS PLAINTIFF-SIDE. Verify Travis Wong represents plaintiff before sending.",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "MJoseph@cullenllp.com",
+      "case": "DaSilva v. Super P57, LLC",
+      "tier": "MEDIUM",
+      "score": 50,
+      "decision_date": "2026-03-26",
+      "attorney": "Michael E. Joseph",
+      "firm": "Cullen and Dykman LLP",
+      "email_confidence": "confirmed (cullenllp.com domain)",
+      "draft_subject": "DaSilva v. Super P57 \u2014 \u00a7 240(1) Liability Next Steps",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "sdebraccio@wilsonelser.com",
+      "case": "Estate of Middleton v. CLR Troy LLC",
+      "tier": "MEDIUM",
+      "score": 55,
+      "decision_date": "2026-03-26",
+      "attorney": "Steven V. DeBraccio",
+      "firm": "Wilson Elser Moskowitz Edelman & Dicker LLP",
+      "email_confidence": "catch-all",
+      "draft_subject": "Estate of Middleton v. CLR Troy LLC \u2014 Post-Affirmance Review",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    },
+    {
+      "email": "gvecchiarelli@milbermakris.com",
+      "case": "Escudero v. Belmont Ave 2321 LLC",
+      "tier": "MEDIUM",
+      "score": 50,
+      "decision_date": "2026-03-26",
+      "attorney": "Giancarlo Santino Vecchiarelli",
+      "firm": "Milber Makris Plousadis & Seiden, LLP",
+      "email_confidence": "ZoomInfo confirmed \u2014 Mimecast SMTP rejection likely filter policy, not bad address",
+      "draft_subject": "Escudero v. Belmont Ave 2321 LLC \u2014 \u00a7 240(1) Liability Next Steps",
+      "status": "SENT_ONCE",
+      "zoho_saved": "2026-04-15",
+      "sent_date": "2026-04-15"
+    }
+  ],
+  "summary": {
+    "killed": 7,
+    "bounced": 4,
+    "delayed": 1,
+    "sent_once": 10,
+    "never_sent": 0,
+    "new_batch_draft_ready": 7,
+    "new_batch_hold": 0,
+    "total_active": 23
+  }
+}

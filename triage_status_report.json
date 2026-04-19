@@ -1,0 +1,16 @@
+{
+  "litigation_triage_status": {
+    "total_high_tier_cases": 149,
+    "cases_ready_for_processing": 149,
+    "stage1_completion": 0,
+    "stage2_completion": 0,
+    "blocking_issue": "Opinion text not fetchable from cloud (nycourts.gov IP blocking)",
+    "resolution": "Execute Stage 2 recovery locally on Grant's Mac or via targeted web search"
+  },
+  "top_10_cases_identified": true,
+  "top_10_preliminary_records_created": true,
+  "stage2_search_queries_prepared": true,
+  "manual_workflow_prepared": true,
+  "ready_for_execution": false,
+  "next_action_required": "Manual web search or local execution of counsel recovery"
+}

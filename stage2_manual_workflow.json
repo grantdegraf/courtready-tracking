@@ -1,0 +1,37 @@
+{
+  "task": "Stage 2 Fallback Recovery - Manual Web Search",
+  "reason": "Cloud IP blocking prevents direct opinion text retrieval from nycourts.gov",
+  "workflow": [
+    {
+      "case": "Perez v ZZZ Carpentry, Inc.",
+      "citation": "2026 NY Slip Op 02293",
+      "ruling": "denied",
+      "target_counsel": "appellant counsel (appeal was denied)",
+      "search_steps": [
+        "1. Visit Justia: search 'Perez v ZZZ Carpentry Inc 2026 NY Slip Op 02293'",
+        "2. Look for attorney profile links (usually 'View Counsel Profiles')",
+        "3. Identify appellant's counsel name and firm",
+        "4. Search firm website for attorney email/phone"
+      ]
+    },
+    {
+      "case": "Sagaille v Kwik Realty LLC",
+      "citation": "2026 NY Slip Op 02298",
+      "ruling": "reversed",
+      "target_counsel": "respondent counsel (trial win was reversed)",
+      "search_steps": [
+        "1. Visit Justia: search 'Sagaille v Kwik Realty LLC 2026 NY Slip Op 02298'",
+        "2. Look for attorney profile links",
+        "3. Identify respondent's counsel name and firm",
+        "4. Search firm website for contact details"
+      ]
+    }
+  ],
+  "next_steps": [
+    "Execute Justia searches locally to identify counsel",
+    "Once counsel identified, run Email Recovery Engine",
+    "Score cases and assign to queue buckets",
+    "Return spreadsheet-ready output for outreach"
+  ],
+  "estimated_effort": "15-20 cases per hour once workflow established"
+}

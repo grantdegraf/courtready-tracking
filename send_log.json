@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2026-04-15T16:46:09.835204",
+    "to": "lsemlies@wilsonelser.com",
+    "subject": "Cacace v. Grandell Rehabilitation \u2014 Possible CPLR 2221(d) Review",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:13.782118",
+    "to": "jchun@herrickfeinstein.com",
+    "subject": "Stile v. C-Air \u2014 Discovery Exposure After Reversal",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:17.004284",
+    "to": "AASnyder@mdwcg.com",
+    "subject": "Pichardo v. George Units LLC \u2014 Liability Reinstated on Remand",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:21.706689",
+    "to": "twong@wsatlaw.com",
+    "subject": "Alvizurez v. North State Realty \u2014 Possible CPLR 5602 Review",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:25.198688",
+    "to": "MJoseph@cullenllp.com",
+    "subject": "DaSilva v. Super P57 \u2014 \u00a7 240(1) Liability Next Steps",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:28.424897",
+    "to": "sdebraccio@wilsonelser.com",
+    "subject": "Estate of Middleton v. CLR Troy LLC \u2014 Post-Affirmance Review",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-15T16:46:31.636390",
+    "to": "gvecchiarelli@milbermakris.com",
+    "subject": "Escudero v. Belmont Ave 2321 LLC \u2014 \u00a7 240(1) Liability Next Steps",
+    "status": "sent",
+    "format": "html",
+    "batch": "new"
+  },
+  {
+    "timestamp": "2026-04-16T01:49:02.029630",
+    "type": "unresolved_contacts_report",
+    "unresolved_count": 7,
+    "status": "sent"
+  },
+  {
+    "timestamp": "2026-04-17T13:05:58.373706+00:00",
+    "to": "pchatzinoff@dantziglaw.com",
+    "subject": "[F2] Re: Breslin Brookhaven, LLC v Rose \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:00.881351+00:00",
+    "to": "ljoseph@sjalegal.com",
+    "subject": "[F2] Re: Capicotto v. Western N.Y. Med. Mgt. \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:03.334022+00:00",
+    "to": "hendricks@rupppfalzgraf.com",
+    "subject": "[F2] Re: Big Moose Operations, LLC v. United Frontier Mut. Ins. \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:05.864799+00:00",
+    "to": "lffesq@yahoo.com",
+    "subject": "[F2] Re: Zormati v. Citibank, N.A. \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:08.443664+00:00",
+    "to": "michael@michaelkennedykarlsonlaw.com",
+    "subject": "[F2] Re: Branch Banking & Trust Co. v. Coote \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:10.903891+00:00",
+    "to": "arychik@katzrychik.com",
+    "subject": "[F2] Re: Daniello v. J.T. Magen & Co. Inc. \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:13.388142+00:00",
+    "to": "intake@jtnylaw.com",
+    "subject": "[F2] Re: American Tr. Ins. Co. v. Barakat PT PC \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  },
+  {
+    "timestamp": "2026-04-17T13:06:15.928319+00:00",
+    "to": "dkleinmann@tarterkrinsky.com",
+    "subject": "[F2] Re: Yong Hong Xie v. Lan Chen \u2014 Timing Update",
+    "status": "sent",
+    "format": "html-as-is",
+    "batch": "F2"
+  }
+]

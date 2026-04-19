@@ -1,0 +1,1249 @@
+[
+  {
+    "slip": "02232",
+    "case_name": "Vera v Xolle Demo LLC",
+    "attorney": "Denise A. Rubin",
+    "firm": "Rubin Law, PLLC",
+    "citation": "2026 NY Slip Op 02232",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 90,
+    "decision_date": "april 14, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction"
+    ]
+  },
+  {
+    "slip": "02157",
+    "case_name": "McIntyre v FNY GP LLC",
+    "attorney": "David P. Gillett",
+    "firm": "Miller, Leiby & Associates, P.C",
+    "citation": "2026 NY Slip Op 02157",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 90,
+    "decision_date": "april 09, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "lease",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02082",
+    "case_name": "Wesco Ins. Co. v Nunez Dental Servs., P.C.",
+    "attorney": "John V. Golaszewski",
+    "firm": "The Casas Law Firm, P.C",
+    "citation": "2026 NY Slip Op 02082",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 86,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02222",
+    "case_name": "Ramaj v Franciosa Complex, LLC",
+    "attorney": "Richard A. Salvato",
+    "firm": "Peirce & Salvato PLLC",
+    "citation": "2026 NY Slip Op 02222",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02231",
+    "case_name": "Vargas v ESRT Empire State Bldg., LLC",
+    "attorney": "Kevin J. Murtagh",
+    "firm": "Ahmuty, Demers & McManus",
+    "citation": "2026 NY Slip Op 02231",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02234",
+    "case_name": "Zurich Am. Ins. Co. v 56th & Park (NY) Owner, LLC",
+    "attorney": "Michael Cassell",
+    "firm": "Hogan & Cassell, LLP",
+    "citation": "2026 NY Slip Op 02234",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "construction",
+      "insurance",
+      "contract",
+      "breach",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02054",
+    "case_name": "Azizy v Hunts Point Terminal Produce Coop. Assn., Inc.",
+    "attorney": "Steven DiSiervi",
+    "firm": "Abrams, Gorelick, Friedman & Jacobson, LLP",
+    "citation": "2026 NY Slip Op 02054",
+    "ruling_direction": "reversed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 07, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02061",
+    "case_name": "Gonzalez v 60-74 Gansevoort St. LLC",
+    "attorney": "Andrew C. Kaye",
+    "firm": "Gallo Vitucci Klar LLP",
+    "citation": "2026 NY Slip Op 02061",
+    "ruling_direction": "unknown",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02063",
+    "case_name": "Jadan v 414 Gerard Owner, LLC",
+    "attorney": "Veronica A. Rozo",
+    "firm": "BBC Law, LLP",
+    "citation": "2026 NY Slip Op 02063",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02068",
+    "case_name": "Meyer v New York Lessee LLC",
+    "attorney": "Brian J. Shoot",
+    "firm": "Sullivan Papain Block McManus Coffinas & Cannavo, P.C",
+    "citation": "2026 NY Slip Op 02068",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "contract",
+      "breach",
+      "lease",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02069",
+    "case_name": "Narvaez v 12 W. 31st St. Corp.",
+    "attorney": "Patrick J. Shelley",
+    "firm": "Kerley, Walsh, Matera & Cinquemani, P.C",
+    "citation": "2026 NY Slip Op 02069",
+    "ruling_direction": "reversed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 07, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "contract",
+      "breach",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02032",
+    "case_name": "350 E. Houston St., LLC v Travelers Indem. Co. of Am.",
+    "attorney": "Evy L. Kazansky",
+    "firm": "Law Office of Eric D. Feldman",
+    "citation": "2026 NY Slip Op 02032",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 85,
+    "decision_date": "april 02, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02221",
+    "case_name": "Qiaoshang Intl. LLC v Bryant Park Funding 100, LLC",
+    "attorney": "David M. Satnick",
+    "firm": "Loeb & Loeb LLP",
+    "citation": "2026 NY Slip Op 02221",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 84,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02058",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Washington",
+    "attorney": "Michael S. Hanusek",
+    "firm": "Fein, Such, Kahn & Shepard, P.C",
+    "citation": "2026 NY Slip Op 02058",
+    "ruling_direction": "dismissed",
+    "ruling_type": "modified",
+    "score": 84,
+    "decision_date": "april 07, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02066",
+    "case_name": "Link Motion Inc. v DLA Piper LLP (us)",
+    "attorney": "Nancy E. Hart",
+    "firm": "Gibson, Dunn & Crutcher LLP",
+    "citation": "2026 NY Slip Op 02066",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 84,
+    "decision_date": "april 07, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "malpractice",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02163",
+    "case_name": "State of N.Y. ex rel. Phone Admin. Servs., Inc. v Verizon N.Y., Inc.",
+    "attorney": "Tejinder Singh",
+    "firm": "Sparacino PLLC",
+    "citation": "2026 NY Slip Op 02163",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 83,
+    "decision_date": "april 09, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02055",
+    "case_name": "Burstein v Watson",
+    "attorney": "Ronnie Schindel",
+    "firm": "Pryor Cashman LLP",
+    "citation": "2026 NY Slip Op 02055",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 83,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02036",
+    "case_name": "Efran v Efran",
+    "attorney": "Jonathan B. Nelson",
+    "firm": "Dorf Nelson & Zauderer LLP",
+    "citation": "2026 NY Slip Op 02036",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 83,
+    "decision_date": "april 02, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02048",
+    "case_name": "Matter of Perlbinder v Perlbinder",
+    "attorney": "Becky Baek",
+    "firm": "Farrell Fritz, P.C",
+    "citation": "2026 NY Slip Op 02048",
+    "ruling_direction": "unknown",
+    "ruling_type": "reversed",
+    "score": 83,
+    "decision_date": "april 02, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02079",
+    "case_name": "Shoo-In, LLC v Rivera",
+    "attorney": "Ge Qu",
+    "firm": "Hang & Associates, PLLC",
+    "citation": "2026 NY Slip Op 02079",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 82,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "breach",
+      "lease",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02059",
+    "case_name": "Ellis v City of New York",
+    "attorney": "Adam S. Katz",
+    "firm": "Goldberg Segalla, LLP",
+    "citation": "2026 NY Slip Op 02059",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 80,
+    "decision_date": "april 07, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ]
+  },
+  {
+    "slip": "02049",
+    "case_name": "Speechio v Starbucks Corp.",
+    "attorney": "Steven R. Gustavson",
+    "firm": "McCormick & Priore, P.C",
+    "citation": "2026 NY Slip Op 02049",
+    "ruling_direction": "unknown",
+    "ruling_type": "modified",
+    "score": 80,
+    "decision_date": "april 02, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ]
+  },
+  {
+    "slip": "02164",
+    "case_name": "Scaglia v Haart",
+    "attorney": "Alexander Sakin",
+    "firm": "Law Office of Alexander Sakin, LLC",
+    "citation": "2026 NY Slip Op 02164",
+    "ruling_direction": "unknown",
+    "ruling_type": "modified",
+    "score": 78,
+    "decision_date": "april 09, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02223",
+    "case_name": "Sanchez-Pesantez v City of New York",
+    "attorney": "Alexandra L. Alvarez",
+    "firm": "Russo & Gould, LLP",
+    "citation": "2026 NY Slip Op 02223",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 77,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "negligence",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02220",
+    "case_name": "Prospect Capital Corp. v Morgan Lewis & Bockius LLP",
+    "attorney": "Adam M. Burton",
+    "firm": "",
+    "citation": "2026 NY Slip Op 02220",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 14, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "malpractice"
+    ]
+  },
+  {
+    "slip": "02229",
+    "case_name": "Unzain v NW 100 Broadway Prop. Owner, LLC",
+    "attorney": "Steven R. Gustavson",
+    "firm": "McCormick & Priore, P.C",
+    "citation": "2026 NY Slip Op 02229",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "contract",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02158",
+    "case_name": "Moreno-Santos v Real Bldrs. Inc.",
+    "attorney": "Michael Peters",
+    "firm": "Siegel & Coonerty LLP",
+    "citation": "2026 NY Slip Op 02158",
+    "ruling_direction": "unknown",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 09, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02165",
+    "case_name": "Slifka v Paul, Weiss, Rifkind, Wharton & Garrison, LLP",
+    "attorney": "James P. Bonner",
+    "firm": "Fleischman Bonner & Rocco LLP",
+    "citation": "2026 NY Slip Op 02165",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 09, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "malpractice",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02040",
+    "case_name": "Holness v 421 Kent Dev., LLC",
+    "attorney": "Eartha Abigail JN. Batiste",
+    "firm": "McMahon, Martine & Gallagher, LLP",
+    "citation": "2026 NY Slip Op 02040",
+    "ruling_direction": "unknown",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 02, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ]
+  },
+  {
+    "slip": "02041",
+    "case_name": "Hudson ES LLC v First Franklin Fin. Corp.",
+    "attorney": "David S. Kleban",
+    "firm": "Patterson Belknap Webb & Tyler LLP",
+    "citation": "2026 NY Slip Op 02041",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 75,
+    "decision_date": "april 02, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "mortgage",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02052",
+    "case_name": "Abuhamdia v New York Presbyt. Hosp.",
+    "attorney": "Justin A. Guilfoyle",
+    "firm": "Baker & Hostetler LLP",
+    "citation": "2026 NY Slip Op 02052",
+    "ruling_direction": "affirmed",
+    "ruling_type": "reversed",
+    "score": 73,
+    "decision_date": "april 07, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02224",
+    "case_name": "Shorehaven Homeowners Assn., Inc. v Campbell",
+    "attorney": "Ronald Francis",
+    "firm": "The Law Offices of Ronald Francis",
+    "citation": "2026 NY Slip Op 02224",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 71,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "real estate"
+    ]
+  },
+  {
+    "slip": "02226",
+    "case_name": "T-Mobile USA, Inc. v Broadcom Inc.",
+    "attorney": "Alison L. Plessman",
+    "firm": "Hueston Hennigan LLP",
+    "citation": "2026 NY Slip Op 02226",
+    "ruling_direction": "unknown",
+    "ruling_type": "denied",
+    "score": 71,
+    "decision_date": "april 14, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02153",
+    "case_name": "Hunold v City of New York",
+    "attorney": "Jimmy Wagner",
+    "firm": "Law Office of Jimmy Wagner",
+    "citation": "2026 NY Slip Op 02153",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 70,
+    "decision_date": "april 09, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ]
+  },
+  {
+    "slip": "02166",
+    "case_name": "Tineo v Bogart",
+    "attorney": "Si Aydiner",
+    "firm": "Wiese & Aydiner, PLLC",
+    "citation": "2026 NY Slip Op 02166",
+    "ruling_direction": "reversed",
+    "ruling_type": "affirmed",
+    "score": 70,
+    "decision_date": "april 09, 2026",
+    "role": "respondent",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ]
+  },
+  {
+    "slip": "02034",
+    "case_name": "Ahdab v New York City Hous. Auth.",
+    "attorney": "Igor Litvak",
+    "firm": "The Litvak Law Firm",
+    "citation": "2026 NY Slip Op 02034",
+    "ruling_direction": "affirmed",
+    "ruling_type": "affirmed",
+    "score": 70,
+    "decision_date": "april 02, 2026",
+    "role": "appellant",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ]
+  },
+  {
+    "slip": "02087",
+    "case_name": "Aberbach-Marolda v Cherner",
+    "attorney": "Brian J. Isaac",
+    "firm": "Pollack, Pollack, Isaac & DeCicco, LLP",
+    "citation": "2026 NY Slip Op 02087",
+    "ruling_direction": "dismissed",
+    "ruling_type": "denied",
+    "score": 75,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach"
+    ]
+  },
+  {
+    "slip": "02084",
+    "case_name": "J.A. v City of New York",
+    "attorney": "Edward J. Pavia",
+    "firm": "Jonathan D'Agostino & Associates, P.C",
+    "citation": "2026 NY Slip Op 02084",
+    "ruling_direction": "unknown",
+    "ruling_type": "modified",
+    "score": 86,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ]
+  },
+  {
+    "slip": "02091",
+    "case_name": "Ash Dev., LLC v Fidelity Natl. Title Ins. Co.",
+    "attorney": "Robert M. Calica",
+    "firm": "Rosenberg Calica Birney Liebman & Ross LLP",
+    "citation": "2026 NY Slip Op 02091",
+    "ruling_direction": "dismissed",
+    "ruling_type": "modified",
+    "score": 93,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02092",
+    "case_name": "Balram v Fiyazuddeen",
+    "attorney": "Vincent A. Henry",
+    "firm": "Shafer Partners, LLP",
+    "citation": "2026 NY Slip Op 02092",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 85,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02095",
+    "case_name": "Bianco v New York City Health & Hosps. Corp.",
+    "attorney": "William Pager",
+    "firm": "",
+    "citation": "2026 NY Slip Op 02095",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 79,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "malpractice",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02097",
+    "case_name": "Carafello v Ruvo",
+    "attorney": "Heather Haralambides",
+    "firm": "O'Connor McGuinness Conte Doyle Oleson Watson & Loftus, LLP",
+    "citation": "2026 NY Slip Op 02097",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 87,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "malpractice"
+    ]
+  },
+  {
+    "slip": "02094",
+    "case_name": "Benjamin v LaSalle Bank, N.A.",
+    "attorney": "Pankaj Malik",
+    "firm": "PM Law P.C",
+    "citation": "2026 NY Slip Op 02094",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 95,
+    "decision_date": "april 8, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "construction",
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02101",
+    "case_name": "Citibank, N.A. v Yanling Wu",
+    "attorney": "Joseph F. Battista",
+    "firm": "Robertson, Anschutz, Schneid, Crane & Partners, PLLC",
+    "citation": "2026 NY Slip Op 02101",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 93,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ]
+  },
+  {
+    "slip": "02102",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Arrigo",
+    "attorney": "Ernest E. Ranalli",
+    "firm": "The Ranalli Law Group, PLLC",
+    "citation": "2026 NY Slip Op 02102",
+    "ruling_direction": "dismissed",
+    "ruling_type": "modified",
+    "score": 91,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02103",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Palma",
+    "attorney": "Jamie C. Krapf",
+    "firm": "McCabe Weisberg & Conway, LLC",
+    "citation": "2026 NY Slip Op 02103",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 89,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02100",
+    "case_name": "Cinquemani v Money Source, Inc.",
+    "attorney": "Michael C. Mul\u00c8",
+    "firm": "Milman Labuda Law Group PLLC",
+    "citation": "2026 NY Slip Op 02100",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 83,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02105",
+    "case_name": "Four RH Corp. v R&N Realty Holding, Inc.",
+    "attorney": "Edward A. Vincent",
+    "firm": "Borchert & LaSpina, P.C",
+    "citation": "2026 NY Slip Op 02105",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 95,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02106",
+    "case_name": "Gupta v Long Is. Jewish Med. Ctr.",
+    "attorney": "",
+    "firm": "Michael Manoussos & Co PLLC",
+    "citation": "2026 NY Slip Op 02106",
+    "ruling_direction": "affirmed",
+    "ruling_type": "modified",
+    "score": 81,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "malpractice",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02104",
+    "case_name": "Diaz v Jhedrian Logistics Corp.",
+    "attorney": "Richard C. Ertel",
+    "firm": "Jennifer S. Adams, PC",
+    "citation": "2026 NY Slip Op 02104",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 84,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02107",
+    "case_name": "Hellman v Village of Upper Nyack",
+    "attorney": "Joshua Annenberg",
+    "firm": "Condon Catina & Mara, PLLC",
+    "citation": "2026 NY Slip Op 02107",
+    "ruling_direction": "affirmed",
+    "ruling_type": "denied",
+    "score": 75,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach"
+    ]
+  },
+  {
+    "slip": "02110",
+    "case_name": "Matter of Barton v New York City Employees Retirement Sys.",
+    "attorney": "G. Wesley Simpson",
+    "firm": "G. Wesley Simpson, P.C.",
+    "citation": "2026 NY Slip Op 02110",
+    "ruling_direction": "affirmed",
+    "ruling_type": "vacated",
+    "score": 71,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02121",
+    "case_name": "Matter of Rye Ridge Park, LLC v Village of Rye Brook",
+    "attorney": "Christie Tomm Addona",
+    "firm": "Silverberg Zalantis LLC",
+    "citation": "2026 NY Slip Op 02121",
+    "ruling_direction": "affirmed",
+    "ruling_type": "denied",
+    "score": 81,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "construction",
+      "contract",
+      "breach",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02142",
+    "case_name": "Romas v County of Suffolk",
+    "attorney": "Eric J. Bressler",
+    "firm": "Wickham, Bressler & Geasa, P.C.",
+    "citation": "2026 NY Slip Op 02142",
+    "ruling_direction": "unknown",
+    "ruling_type": "denied",
+    "score": 79,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ]
+  },
+  {
+    "slip": "02126",
+    "case_name": "NYCTL 2019-A Trust v Westside Plaza Realty, LLC",
+    "attorney": "Matthew J. Routh",
+    "firm": "Shiryak, Bowman, Anderson, Gill & Kadochnikov LLP",
+    "citation": "2026 NY Slip Op 02126",
+    "ruling_direction": "affirmed",
+    "ruling_type": "vacated",
+    "score": 79,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "foreclosure",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02144",
+    "case_name": "Star201, LLC v Martinez",
+    "attorney": "Jennifer N. Levy",
+    "firm": "Twyla Cater",
+    "citation": "2026 NY Slip Op 02144",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 93,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ]
+  },
+  {
+    "slip": "02143",
+    "case_name": "Simone v Colin Dev., LLC",
+    "attorney": "Nicholas P. Calabria",
+    "firm": "Ahmuty, Demers & McManus",
+    "citation": "2026 NY Slip Op 02143",
+    "ruling_direction": "affirmed",
+    "ruling_type": "denied",
+    "score": 95,
+    "decision_date": "april 8, 2026",
+    "role": "respondent-appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "contract",
+      "negligence",
+      "personal injury"
+    ]
+  },
+  {
+    "slip": "02147",
+    "case_name": "Weiss v Fran Corp.",
+    "attorney": "Benjamin S. Goldstein",
+    "firm": "Goldstein & Goldstein, P.C",
+    "citation": "2026 NY Slip Op 02147",
+    "ruling_direction": "reversed",
+    "ruling_type": "reversed",
+    "score": 95,
+    "decision_date": "april 8, 2026",
+    "role": "respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "contract",
+      "breach",
+      "negligence",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02146",
+    "case_name": "U.S. Bank, N.A. v Benjamin",
+    "attorney": "Pankaj Malik",
+    "firm": "PM Law P.C",
+    "citation": "2026 NY Slip Op 02146",
+    "ruling_direction": "affirmed",
+    "ruling_type": "vacated",
+    "score": 94,
+    "decision_date": "april 8, 2026",
+    "role": "appellant-respondent",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "02148",
+    "case_name": "Wilmington Trust, N.A. v Delfeus",
+    "attorney": "Steven Alexander Biolsi",
+    "firm": "Biolsi Law Group, P.C",
+    "citation": "2026 NY Slip Op 02148",
+    "ruling_direction": "affirmed",
+    "ruling_type": "vacated",
+    "score": 87,
+    "decision_date": "april 8, 2026",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ]
+  },
+  {
+    "slip": "01975",
+    "case_name": "New Penn Fin., LLC v Dancy",
+    "attorney": "Christopher Thompson",
+    "firm": "",
+    "citation": "2026 NY Slip Op 01975",
+    "ruling_direction": "affirmed",
+    "ruling_type": "unknown",
+    "score": 71,
+    "decision_date": "april 1st",
+    "role": "appellant",
+    "procedural_hooks": [],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "contract"
+    ]
+  }
+]

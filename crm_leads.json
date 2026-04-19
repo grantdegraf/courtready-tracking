@@ -1,0 +1,562 @@
+[
+  {
+    "First_Name": "Denise",
+    "Last_Name": "A. Rubin",
+    "Email": "drubin@rubindivorcelaw.com",
+    "Company": "Rubin Law, PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02232 | Tier: HIGH"
+  },
+  {
+    "First_Name": "David",
+    "Last_Name": "P. Gillett",
+    "Email": "dgillett@millerleiby.com",
+    "Company": "Miller, Leiby & Associates, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02157 | Tier: HIGH"
+  },
+  {
+    "First_Name": "John",
+    "Last_Name": "V. Golaszewski",
+    "Email": "John@casaslawfirm.com",
+    "Company": "The Casas Law Firm, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02082 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Richard",
+    "Last_Name": "A. Salvato",
+    "Email": "rsalvato@peircesalvato.com",
+    "Company": "Peirce & Salvato PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02222 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Kevin",
+    "Last_Name": "J. Murtagh",
+    "Email": "kmurtagh@admlaw.com",
+    "Company": "Ahmuty, Demers & McManus",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02231 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Michael",
+    "Last_Name": "Cassell",
+    "Email": "mcassell@hogancassell.com",
+    "Company": "Hogan & Cassell, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02234 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Steven",
+    "Last_Name": "DiSiervi",
+    "Email": "sdisiervi@agfjlaw.com",
+    "Company": "Abrams, Gorelick, Friedman & Jacobson, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02054 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Andrew",
+    "Last_Name": "C. Kaye",
+    "Email": "akaye@gvlaw.com",
+    "Company": "Gallo Vitucci Klar LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02061 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Veronica",
+    "Last_Name": "A. Rozo",
+    "Email": "vrozo@bbclawfirm.com",
+    "Company": "BBC Law, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02063 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Brian",
+    "Last_Name": "J. Shoot",
+    "Email": "bshoot@triallaw1.com",
+    "Company": "Sullivan Papain Block McManus Coffinas & Cannavo, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02068 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Patrick",
+    "Last_Name": "J. Shelley",
+    "Email": "pshelley@kerleywalsh.com",
+    "Company": "Kerley, Walsh, Matera & Cinquemani, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02069 | Tier: HIGH"
+  },
+  {
+    "First_Name": "David",
+    "Last_Name": "M. Satnick",
+    "Email": "dsatnick@loeb.com",
+    "Company": "Loeb & Loeb LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02221 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Michael",
+    "Last_Name": "S. Hanusek",
+    "Email": "mhanusek@feinsuch.com",
+    "Company": "Fein, Such, Kahn & Shepard, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02058 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Nancy",
+    "Last_Name": "E. Hart",
+    "Email": "nhart@gibsondunn.com",
+    "Company": "Gibson, Dunn & Crutcher LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02066 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Tejinder",
+    "Last_Name": "Singh",
+    "Email": "tsingh@sparacinopllc.com",
+    "Company": "Sparacino PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02163 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Ronnie",
+    "Last_Name": "Schindel",
+    "Email": "RSchindel@pryorcashman.com",
+    "Company": "Pryor Cashman LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02055 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Jonathan",
+    "Last_Name": "B. Nelson",
+    "Email": "jnelson@dorflaw.com",
+    "Company": "Dorf Nelson & Zauderer LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02036 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Becky",
+    "Last_Name": "Baek",
+    "Email": "bbaek@farrellfritz.com",
+    "Company": "Farrell Fritz, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02048 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Ge",
+    "Last_Name": "Qu",
+    "Email": "gqu@hanglaw.com",
+    "Company": "Hang & Associates, PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02079 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Adam",
+    "Last_Name": "S. Katz",
+    "Email": "akatz@goldbergsegalla.com",
+    "Company": "Goldberg Segalla, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02059 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Steven",
+    "Last_Name": "R. Gustavson",
+    "Email": "sgustavson@mccormickpriore.com",
+    "Company": "McCormick & Priore, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02049 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Alexander",
+    "Last_Name": "Sakin",
+    "Email": "alex@sakin-law.com",
+    "Company": "Law Office of Alexander Sakin, LLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02164 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Alexandra",
+    "Last_Name": "L. Alvarez",
+    "Email": "aalvarez@russogould.com",
+    "Company": "Russo & Gould, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02223 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Michael",
+    "Last_Name": "Peters",
+    "Email": "mpeters@siegelandcoonerty.com",
+    "Company": "Siegel & Coonerty LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02158 | Tier: HIGH"
+  },
+  {
+    "First_Name": "James",
+    "Last_Name": "P. Bonner",
+    "Email": "jbonner@fbrllp.com",
+    "Company": "Fleischman Bonner & Rocco LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02165 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Eartha",
+    "Last_Name": "Abigail JN. Batiste",
+    "Email": "ebatiste@mmglawyers.com",
+    "Company": "McMahon, Martine & Gallagher, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02040 | Tier: HIGH"
+  },
+  {
+    "First_Name": "David",
+    "Last_Name": "S. Kleban",
+    "Email": "dkleban@pbwt.com",
+    "Company": "Patterson Belknap Webb & Tyler LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02041 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Justin",
+    "Last_Name": "A. Guilfoyle",
+    "Email": "jguilfoyle@bakerlaw.com",
+    "Company": "Baker & Hostetler LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02052 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Ronald",
+    "Last_Name": "Francis",
+    "Email": "rfrancis@constructionattorney.net",
+    "Company": "The Law Offices of Ronald Francis",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02224 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Alison",
+    "Last_Name": "L. Plessman",
+    "Email": "aplessman@hueston.com",
+    "Company": "Hueston Hennigan LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02226 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Counsel",
+    "Last_Name": "Unknown",
+    "Email": "cbletsch@pecklaw.com",
+    "Company": "Law Firm",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02201 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Counsel",
+    "Last_Name": "Unknown",
+    "Email": "dmejia@oslaw.com",
+    "Company": "Law Firm",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02202 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Counsel",
+    "Last_Name": "Unknown",
+    "Email": "julia.audibert@wilsonelser.com",
+    "Company": "Law Firm",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02203 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Jimmy",
+    "Last_Name": "Wagner",
+    "Email": "jimmy013@gmail.com",
+    "Company": "Law Office of Jimmy Wagner",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02153 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Si",
+    "Last_Name": "Aydiner",
+    "Email": "saydiner@walawny.com",
+    "Company": "Wiese & Aydiner, PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02166 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Igor",
+    "Last_Name": "Litvak",
+    "Email": "Igor@LitvakLawNY.com",
+    "Company": "The Litvak Law Firm",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02034 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Ripal",
+    "Last_Name": "J. Gajjar",
+    "Email": "info@thhjrlaw.com",
+    "Company": "Gajjar Law Firm, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02065 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Brian",
+    "Last_Name": "J. Isaac",
+    "Email": "bji@ppid.com",
+    "Company": "Pollack, Pollack, Isaac & DeCicco, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02087 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Edward",
+    "Last_Name": "J. Pavia",
+    "Email": "epavia@daglawteam.com",
+    "Company": "Jonathan D'Agostino & Associates, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02084 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Robert",
+    "Last_Name": "M. Calica",
+    "Email": "rcalica@rosenbergllp.com",
+    "Company": "Rosenberg Calica Birney Liebman & Ross LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02091 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Vincent",
+    "Last_Name": "A. Henry",
+    "Email": "VHenry@ShaferPartners.com",
+    "Company": "Shafer Partners, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02092 | Tier: HIGH"
+  },
+  {
+    "First_Name": "William",
+    "Last_Name": "Pager",
+    "Email": "info@pagerlaw.com",
+    "Company": "Law Firm",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02095 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Heather",
+    "Last_Name": "Haralambides",
+    "Email": "hharalambides@omcdoc.com",
+    "Company": "O'Connor McGuinness Conte Doyle Oleson Watson & Loftus, LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02097 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Pankaj",
+    "Last_Name": "Malik",
+    "Email": "malik@pmlawpcny.com",
+    "Company": "PM Law P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02094 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Joseph",
+    "Last_Name": "F. Battista",
+    "Email": "jbattista@raslaw.com",
+    "Company": "Robertson, Anschutz, Schneid, Crane & Partners, PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02101 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Ernest",
+    "Last_Name": "E. Ranalli",
+    "Email": "eranalli@ranallilawgroup.com",
+    "Company": "The Ranalli Law Group, PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02102 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Jamie",
+    "Last_Name": "C. Krapf",
+    "Email": "jkrapf@mwc-law.com",
+    "Company": "McCabe Weisberg & Conway, LLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02103 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Michael",
+    "Last_Name": "C. Mul\u00c8",
+    "Email": "mmule@milmanlabudalaw.com",
+    "Company": "Milman Labuda Law Group PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02100 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Edward",
+    "Last_Name": "A. Vincent",
+    "Email": "evincent@blpcny.com",
+    "Company": "Borchert & LaSpina, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02105 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Michael",
+    "Last_Name": "Manoussos",
+    "Email": "info@mmlaw-pllc.com",
+    "Company": "Michael Manoussos & Co PLLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02106 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Christie",
+    "Last_Name": "Tomm Addona",
+    "Email": "Addona@szlawfirm.net",
+    "Company": "Silverberg Zalantis LLC",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02121 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Eric",
+    "Last_Name": "J. Bressler",
+    "Email": "ebressler@wbglawyers.com",
+    "Company": "Wickham, Bressler & Geasa, P.C.",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02142 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Matthew",
+    "Last_Name": "J. Routh",
+    "Email": "mrouth@sbagk.com",
+    "Company": "Shiryak, Bowman, Anderson, Gill & Kadochnikov LLP",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02126 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Nicholas",
+    "Last_Name": "P. Calabria",
+    "Email": "ncalabria@admlaw.com",
+    "Company": "Ahmuty, Demers & McManus",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02143 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Benjamin",
+    "Last_Name": "S. Goldstein",
+    "Email": "bgoldstein@ggpilaw.com",
+    "Company": "Goldstein & Goldstein, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02147 | Tier: HIGH"
+  },
+  {
+    "First_Name": "Steven",
+    "Last_Name": "Alexander Biolsi",
+    "Email": "sbiolsi@biolsilawgroup.com",
+    "Company": "Biolsi Law Group, P.C",
+    "Designation": "Attorney",
+    "Lead_Source": "Web Research",
+    "Lead_Status": "Not Contacted",
+    "Description": "NY Court Decision | 2026 NY Slip Op 02148 | Tier: HIGH"
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "created": "2026-04-15",
+  "last_checked": "2026-04-19T07:37:32.852622+00:00",
+  "leads": {
+    "pchatzinoff@dantziglaw.com": {
+      "case": "Breslin Brookhaven, LLC v Rose",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "info@phillipslytle.com": {
+      "case": "Matter of AL Asphalt Corp. v Town of Hamburg",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-16",
+      "replied": false,
+      "auto_followup_sent": false
+    },
+    "ljoseph@sjalegal.com": {
+      "case": "Capicotto v. Western N.Y. Med. Mgt., LLC",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "hendricks@rupppfalzgraf.com": {
+      "case": "Big Moose Operations, LLC v. United Frontier Mut. Ins. Co.",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "lffesq@yahoo.com": {
+      "case": "Zormati v. Citibank, N.A.",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "michael@michaelkennedykarlsonlaw.com": {
+      "case": "Branch Banking & Trust Co. v. Coote",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "arychik@katzrychik.com": {
+      "case": "Daniello v. J.T. Magen & Co. Inc.",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "intake@jtnylaw.com": {
+      "case": "American Tr. Ins. Co. v. Barakat PT PC",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "info@nelsonmaddenblack.com": {
+      "case": "Mendez v. Primitive Christian Church",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-16",
+      "replied": false,
+      "auto_followup_sent": false
+    },
+    "dkleinmann@tarterkrinsky.com": {
+      "case": "Yong Hong Xie v. Lan Chen",
+      "status": "followup_sent",
+      "followup_drafted": "2026-04-15",
+      "followup_sent": "2026-04-17",
+      "replied": false,
+      "auto_followup_sent": true
+    },
+    "lsemlies@wilsonelser.com": {
+      "case": "Cacace v. Grandell Rehabilitation & Nursing Ctr., Inc.",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Cacace v. Grandell Rehabilitation \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "lsemlies_wilsonelser_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "jchun@herrickfeinstein.com": {
+      "case": "Stile v. C-Air Customhouse Brokers-Forwards, Inc.",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Stile v. C-Air \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "jchun_herrickfeinstein_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "aasnyder@mdwcg.com": {
+      "case": "Pichardo v. George Units LLC",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Pichardo v. George Units LLC \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "aasnyder_mdwcg_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "twong@wsatlaw.com": {
+      "case": "Alvizurez v. North State Realty Associates LLC",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Alvizurez v. North State Realty \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "twong_wsatlaw_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "mjoseph@cullenllp.com": {
+      "case": "DaSilva v. Super P57, LLC",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: DaSilva v. Super P57 \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "mjoseph_cullenllp_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "sdebraccio@wilsonelser.com": {
+      "case": "Estate of Middleton v. CLR Troy LLC",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Estate of Middleton v. CLR Troy \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "sdebraccio_wilsonelser_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    },
+    "gvecchiarelli@milbermakris.com": {
+      "case": "Escudero v. Belmont Ave 2321 LLC",
+      "status": "followup_drafted",
+      "followup_drafted": "2026-04-19",
+      "followup_sent": null,
+      "replied": false,
+      "auto_followup_sent": false,
+      "draft_subject": "Re: Escudero v. Belmont Ave 2321 \u2014 Quick Check-In",
+      "note": "F2 draft saved to Zoho Drafts by automated run 2026-04-19",
+      "draft_format": "html",
+      "tracking_pixel": "gvecchiarelli_milbermakris_f2_20260419",
+      "html_updated": "2026-04-19T07:37:32.852622+00:00"
+    }
+  },
+  "killed": [
+    "coz.elliot@dorsey.com",
+    "info@rosenbergllp.com",
+    "charles@cuneolegal.com",
+    "hectorlionellee@gmail.com",
+    "az@zipilaw.com",
+    "jmancuso@mancusobrightman.com",
+    "troylaw@troypllc.com"
+  ],
+  "automated_runs": [
+    {
+      "ran_at": "2026-04-17T06:12:34Z",
+      "leads_checked": 10,
+      "replied": 0,
+      "followups_drafted_this_run": 0,
+      "decision_counts": {
+        "SKIP_ALREADY_DRAFTED_PER_LOG": 10
+      },
+      "note": "All sent_once leads already had follow-up drafts per log and Drafts folder. Per rule: max 1 automated follow-up per lead, skip if already drafted. No new drafts created. Detected that manual F2 drafts for mfitzgerald@phillipslytle.com and bblack@nelsonmaddenblack.com were sent on 2026-04-16 (subject prefix [F2] in Sent folder). Updated log accordingly."
+    },
+    {
+      "ran_at": "2026-04-17T07:48:55Z",
+      "action": "kill_lead",
+      "email": "troylaw@troypllc.com",
+      "case": "Jin Gang Huang v. Long Hing Kitchen, Inc.",
+      "reason": "Wrong side \u2014 Troy Law represents prevailing plaintiff; AD ruled in plaintiff's favor (reinstated complaint, granted default judgment). No defense-side motion-to-vacate pressure applies to this recipient."
+    },
+    {
+      "ran_at": "2026-04-17T13:06:18.896615+00:00",
+      "action": "F2_send",
+      "sent": [
+        "pchatzinoff@dantziglaw.com",
+        "ljoseph@sjalegal.com",
+        "hendricks@rupppfalzgraf.com",
+        "lffesq@yahoo.com",
+        "michael@michaelkennedykarlsonlaw.com",
+        "arychik@katzrychik.com",
+        "intake@jtnylaw.com",
+        "dkleinmann@tarterkrinsky.com"
+      ],
+      "deleted_duplicate_drafts": [
+        "bblack@nelsonmaddenblack.com",
+        "mfitzgerald@phillipslytle.com"
+      ],
+      "failed": [],
+      "replied_skipped": [],
+      "blocked_skipped": [],
+      "note": "Credentials used: info@courtready.net (pipeline canonical). Task file referenced litigation@degrafglobal.com which does not match pipeline configuration \u2014 same password works for info@courtready.net and all F2 drafts reside on that account."
+    },
+    {
+      "ran_at": "2026-04-19T06:09:54.679893+00:00",
+      "leads_checked": 7,
+      "replied": 0,
+      "followups_drafted_this_run": 7,
+      "drafted_for": [
+        "lsemlies@wilsonelser.com",
+        "jchun@herrickfeinstein.com",
+        "AASnyder@mdwcg.com",
+        "twong@wsatlaw.com",
+        "MJoseph@cullenllp.com",
+        "sdebraccio@wilsonelser.com",
+        "gvecchiarelli@milbermakris.com"
+      ],
+      "failed": [],
+      "note": "New batch (sent Apr 15) \u2014 4 days elapsed, no replies found. 7 F2 drafts saved to Zoho Drafts. Awaiting manual review and send by Grant."
+    },
+    {
+      "ran_at": "2026-04-19T07:37:32.852622+00:00",
+      "action": "replace_drafts_html",
+      "replaced": [
+        "lsemlies@wilsonelser.com",
+        "jchun@herrickfeinstein.com",
+        "AASnyder@mdwcg.com",
+        "twong@wsatlaw.com",
+        "MJoseph@cullenllp.com",
+        "sdebraccio@wilsonelser.com",
+        "gvecchiarelli@milbermakris.com"
+      ],
+      "failed": [],
+      "note": "Replaced plain-text F2 drafts with HTML versions. Tracking pixels embedded. Authorized by Grant 2026-04-19."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-04-16T18:46:26.497466",
+  "task": "CourtReady Daily Court Decision Pull",
+  "results": {
+    "courtlistener_rss": {
+      "status": "completed",
+      "opinions_processed": 60,
+      "criminal_filtered": 28,
+      "civil_opinions": 32,
+      "medium_high_tier": 32,
+      "new_leads_added": 0,
+      "note": "All 32 medium/high tier opinions from past 2 weeks were already in queue"
+    },
+    "nycourts_scraper": {
+      "status": "blocked",
+      "reason": "Cloud server IP blocked by nycourts.gov (403 Forbidden)",
+      "solution": "Must run locally on Mac: python3 nycourts_scraper.py pull --dept 1..4 --append analyzed_cases.json",
+      "ad1_to_ad4": "Not pulled (would require 4x per-department runs)"
+    }
+  },
+  "queue_state": {
+    "total_cases": 438,
+    "by_tier": {
+      "HIGH": 149,
+      "MEDIUM": 289,
+      "LOW": 0
+    },
+    "by_source": {
+      "courtlistener_ny": 30,
+      "courtlistener_ca2": 14,
+      "nycourts_direct": 57,
+      "nycourts_slipop": 14,
+      "nycourts_ad1": 19,
+      "nycourts_ad2": 156,
+      "nycourts_ad3": 45,
+      "nycourts_ad4": 103
+    }
+  },
+  "summary": {
+    "new_leads_today": 0,
+    "queue_growth": "438 (unchanged from start of day)",
+    "next_actions": [
+      "Run nycourts_scraper.py on local Mac to pull decisions from all 4 AD departments",
+      "Follow-up wave 2 scheduled for April 23, 2026"
+    ]
+  }
+}

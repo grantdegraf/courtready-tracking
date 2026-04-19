@@ -1,0 +1,1333 @@
+{
+  "token": "21423e0268ce3fbc5170f1e944c8d9f634996945",
+  "last_search": "2026-04-15 18:05",
+  "cached_results": [
+    {
+      "absolute_url": "/opinion/10840340/branch-banking-trust-co-v-coote/",
+      "attorney": "",
+      "caseName": "Branch Banking & Trust Co. v. Coote",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01912"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840340,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 32225/15; Appeal No. 6232-6233; Case No. 2025-02843, 2025-03637",
+      "docket_id": 73171538,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:12:19.686897Z",
+        "date_created": "2026-04-09T21:11:45.852720Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            4583673,
+            5538424,
+            5772660,
+            9879019
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01912.htm",
+          "id": 11307684,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/branch_banking__trust_co._v._coote.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:22.450417Z",
+            "date_created": "2026-04-09T21:11:45.876014Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "f453caf390718c911ab61be2f9fe580f93011919",
+          "snippet": "Branch Banking & Trust Co. v Coote (2026 NY Slip Op 01912)\n\n\n\n\n\nBranch Banking & Trust Co. v Coote\n\n\n2026 NY Slip Op 01912\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307684
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840339/daniello-v-jt-magen-co-inc/",
+      "attorney": "",
+      "caseName": "Daniello v. J.T. Magen & Co. Inc.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01913"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840339,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 158947/19; Appeal No. 6244; Case No. 2025-02494",
+      "docket_id": 73171537,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:12:10.536314Z",
+        "date_created": "2026-04-09T21:11:43.482616Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            2566605,
+            4524029,
+            5537536,
+            5711393,
+            5746160
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01913.htm",
+          "id": 11307683,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/daniello_v._j.t._magen__co._inc..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:00.875776Z",
+            "date_created": "2026-04-09T21:11:43.505710Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "d70354d2875ef5a825b96b143551034204d012e4",
+          "snippet": "Daniello v J.T. Magen & Co. Inc. (2026 NY Slip Op 01913)\n\n\n\n\n\nDaniello v J.T. Magen & Co. Inc.\n\n\n2026 NY Slip Op 01913\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307683
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840338/drew-v-u-haul-intl-inc/",
+      "attorney": "",
+      "caseName": "Drew v. U-Haul Intl. Inc.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01914"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840338,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 24/22; Appeal No. 6248; Case No. 2025-02585",
+      "docket_id": 73171536,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:12:09.681366Z",
+        "date_created": "2026-04-09T21:11:42.083201Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            3167917
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01914.htm",
+          "id": 11307682,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/drew_v._u-haul_intl._inc..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:04.337945Z",
+            "date_created": "2026-04-09T21:11:42.106552Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "502d48becb47be1704fbd7e3db3817b6790144eb",
+          "snippet": "Drew v U-Haul Intl. Inc. (2026 NY Slip Op 01914)\n\n\n\n\n\nDrew v U-Haul Intl. Inc.\n\n\n2026 NY Slip Op 01914\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion i",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307682
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840337/kent-v-bernstein/",
+      "attorney": "",
+      "caseName": "Kent v. Bernstein",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01917"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840337,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 152536/22 ; Appeal No. 6235; Case No. 2025-05052",
+      "docket_id": 73171535,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:12:10.238892Z",
+        "date_created": "2026-04-09T21:11:40.695868Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            5529204,
+            5531689,
+            6084165,
+            6097585,
+            6317259
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01917.htm",
+          "id": 11307681,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/kent_v._bernstein.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:07.286309Z",
+            "date_created": "2026-04-09T21:11:40.720786Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "5aabc43d3b551860a38c13ef6356ff5b0c3386fa",
+          "snippet": "Kent v Bernstein (2026 NY Slip Op 01917)\n\n\n\n\n\nKent v Bernstein\n\n\n2026 NY Slip Op 01917\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected an",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307681
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840336/levin-v-salvini/",
+      "attorney": "",
+      "caseName": "Levin v. Salvini",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01918"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840336,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 650477/17; Appeal No. 6239; Case No. 2025-00782",
+      "docket_id": 73171534,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:12:00.677757Z",
+        "date_created": "2026-04-09T21:11:39.419617Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            2080792,
+            2592506,
+            5489093,
+            5993039
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01918.htm",
+          "id": 11307680,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/levin_v._salvini.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:53.289783Z",
+            "date_created": "2026-04-09T21:11:39.443380Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "d567a8c2415262a030cdcd69c8139dcd3d95a11c",
+          "snippet": "Levin v Salvini (2026 NY Slip Op 01918)\n\n\n\n\n\nLevin v Salvini\n\n\n2026 NY Slip Op 01918\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected and ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307680
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840335/matter-of-as-v-ss/",
+      "attorney": "",
+      "caseName": "Matter of A.S. v. S.S.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01928"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840335,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. V-01846/21, V-01847/21|Appeal No. 6234|Case No. 2025-02572|",
+      "docket_id": 73171533,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:37.829549Z",
+        "date_created": "2026-04-09T21:11:37.717841Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01928.htm",
+          "id": 11307679,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_a.s._v._s.s..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:11:37.870075Z",
+            "date_created": "2026-04-09T21:11:37.739952Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "e88421fa4e38d8540f5eaf043dd9a589e81c788e",
+          "snippet": "",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307679
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840334/matter-of-gomez-v-new-york-city-dept-of-bldgs/",
+      "attorney": "",
+      "caseName": "Matter of Gomez v. New York City Dept. of Bldgs.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01915"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840334,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 812309/23; Appeal No. 6238; Case No. 2024-05476",
+      "docket_id": 73171532,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:59.047820Z",
+        "date_created": "2026-04-09T21:11:36.177578Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            5693290,
+            5779534,
+            5812613,
+            11155118
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01915.htm",
+          "id": 11307678,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_gomez_v._new_york_city_dept._of_bldgs..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:56.044754Z",
+            "date_created": "2026-04-09T21:11:36.199739Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "996b39415ed9c25f2e8e27e7808eec22aae4beea",
+          "snippet": "Matter of Gomez v New York City Dept. of Bldgs. (2026 NY Slip Op 01915)\n\n\n\n\n\nMatter of Gomez v New York City Dept. of Bldgs.\n\n\n2026 NY Slip Op 01915\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307678
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840333/matter-of-jeanlouis-v-new-york-city-dept-of-educ/",
+      "attorney": "",
+      "caseName": "Matter of Jeanlouis v. New York City Dept. of Educ.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01916"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840333,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 153170/24; Appeal No. 6243; Case No. 2025-00528",
+      "docket_id": 73171531,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:58.583387Z",
+        "date_created": "2026-04-09T21:11:34.719619Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            9909137
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01916.htm",
+          "id": 11307677,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_jeanlouis_v._new_york_city_dept._of_educ..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:47.379070Z",
+            "date_created": "2026-04-09T21:11:34.742500Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "bfce52f41b89d1ce81f1691f157e5136479d0917",
+          "snippet": "Matter of Jeanlouis v New York City Dept. of Educ. (2026 NY Slip Op 01916)\n\n\n\n\n\nMatter of Jeanlouis v New York City Dept. of Educ.\n\n\n2026 NY Slip Op 01916\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 43",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307677
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840332/matter-of-mcmurdo/",
+      "attorney": "",
+      "caseName": "Matter of McMurdo",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01919"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840332,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Motion No. 2026-00345; Case No. 2025-04732",
+      "docket_id": 73171530,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:57.059878Z",
+        "date_created": "2026-04-09T21:11:33.382577Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            4686556
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01919.htm",
+          "id": 11307676,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_mcmurdo.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:45.752568Z",
+            "date_created": "2026-04-09T21:11:33.404357Z"
+          },
+          "ordering_key": null,
+          "per_curiam": true,
+          "sha1": "4c4131e52a50a33337a1970105a4773e77d8fc8a",
+          "snippet": "Matter of McMurdo (2026 NY Slip Op 01919)\n\n\n\n\n\nMatter of McMurdo\n\n\n2026 NY Slip Op 01919\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\nPer Curiam \n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307676
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840331/matter-of-meyerowitz/",
+      "attorney": "",
+      "caseName": "Matter of Meyerowitz",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01920"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840331,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Motion No. 2026-00331; Case No. 2026-00342",
+      "docket_id": 73171529,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:56.298584Z",
+        "date_created": "2026-04-09T21:11:31.918811Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01920.htm",
+          "id": 11307675,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_meyerowitz.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:39.209421Z",
+            "date_created": "2026-04-09T21:11:31.942143Z"
+          },
+          "ordering_key": null,
+          "per_curiam": true,
+          "sha1": "e04b8921083ab9cf34d21df5ccd350fb569316c8",
+          "snippet": "Matter of Meyerowitz (2026 NY Slip Op 01920)\n\n\n\n\n\nMatter of Meyerowitz\n\n\n2026 NY Slip Op 01920\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\nPer Curiam \n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307675
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840330/matter-of-ojv-sv/",
+      "attorney": "",
+      "caseName": "Matter of O.J.V. (S.V.)",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01930"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840330,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Docket No. B08712/24, B08713/24; Appeal No. 6240-6240A; Case No. 2025-03371",
+      "docket_id": 73171528,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:54.739537Z",
+        "date_created": "2026-04-09T21:11:29.335325Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            4121283,
+            4537316,
+            5784897
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01930.htm",
+          "id": 11307674,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/matter_of_o.j.v._s.v..html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:42.176846Z",
+            "date_created": "2026-04-09T21:11:29.357836Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "d75bb257f13d96a48e695751d4ed75df042a39dd",
+          "snippet": "Matter of O.J.V. (S.V.) (2026 NY Slip Op 01930)\n\n\n\n\n\nMatter of O.J.V. (S.V.)\n\n\n2026 NY Slip Op 01930\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307674
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840329/people-v-billips/",
+      "attorney": "",
+      "caseName": "People v. Billips",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01921"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840329,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Ind. No. 4658/17; Appeal No. 6247; Case No. 2019-5242",
+      "docket_id": 73171527,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:54.233536Z",
+        "date_created": "2026-04-09T21:11:27.493812Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            2040509,
+            2738269,
+            5537810,
+            5681296,
+            9704688,
+            9822533
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01921.htm",
+          "id": 11307673,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_v._billips.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:40.028726Z",
+            "date_created": "2026-04-09T21:11:27.518084Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "991ae101c2b4069c4a1fb02cab95e707c64c9dda",
+          "snippet": "People v Billips (2026 NY Slip Op 01921)\n\n\n\n\n\nPeople v Billips\n\n\n2026 NY Slip Op 01921\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected an",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307673
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840328/people-v-hernandez/",
+      "attorney": "",
+      "caseName": "People v. Hernandez",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01922"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840328,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Ind. No. 2157/14; Appeal No. 6237; Case No. 2024-06132",
+      "docket_id": 73171526,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:22:18.423145Z",
+        "date_created": "2026-04-09T21:11:26.152033Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            2140847,
+            9433986
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01922.htm",
+          "id": 11307672,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_v._hernandez.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:22:21.650158Z",
+            "date_created": "2026-04-09T21:11:26.177331Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "877a087f35cd1bea483aba15f5378a99129061af",
+          "snippet": "People v Hernandez (2026 NY Slip Op 01922)\n\n\n\n\n\nPeople v Hernandez\n\n\n2026 NY Slip Op 01922\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrecte",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307672
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840327/people-v-merant/",
+      "attorney": "",
+      "caseName": "People v. Merant",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01923"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840327,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Ind. No. 1058/21; Appeal No. 6231; Case No. 2023-02577",
+      "docket_id": 73171525,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:53.609063Z",
+        "date_created": "2026-04-09T21:11:24.666149Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01923.htm",
+          "id": 11307671,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_v._merant.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:35.058810Z",
+            "date_created": "2026-04-09T21:11:24.689468Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "de66c58afd66990827e222356324a80a4bbd57b4",
+          "snippet": "People v Merant (2026 NY Slip Op 01923)\n\n\n\n\n\nPeople v Merant\n\n\n2026 NY Slip Op 01923\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected and ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307671
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840326/people-v-pichardo/",
+      "attorney": "",
+      "caseName": "People v. Pichardo",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01924"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840326,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Ind. No. 989/18; Appeal No. 6242; Case No. 2020-00103",
+      "docket_id": 73171524,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:52.691553Z",
+        "date_created": "2026-04-09T21:11:22.952325Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01924.htm",
+          "id": 11307670,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_v._pichardo.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:13:18.487496Z",
+            "date_created": "2026-04-09T21:11:22.975323Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "19d4c5b5184eb757254f8ca771ea6cdac9923854",
+          "snippet": "People v Pichardo (2026 NY Slip Op 01924)\n\n\n\n\n\nPeople v Pichardo\n\n\n2026 NY Slip Op 01924\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307670
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840325/people-v-whatts/",
+      "attorney": "",
+      "caseName": "People v. Whatts",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01925"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840325,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Ind. No. 1986/19; Appeal No. 5926; Case No. 2023-00703",
+      "docket_id": 73171522,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:52.605756Z",
+        "date_created": "2026-04-09T21:11:21.484832Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            1998201,
+            2065406,
+            5531704,
+            5538777
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01925.htm",
+          "id": 11307669,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_v._whatts.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:39.477241Z",
+            "date_created": "2026-04-09T21:11:21.507738Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "2572edaabb0a4603b6d29f547d6586ff7a20fc48",
+          "snippet": "People v Whatts (2026 NY Slip Op 01925)\n\n\n\n\n\nPeople v Whatts\n\n\n2026 NY Slip Op 01925\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis opinion is uncorrected and ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307669
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840324/pichardo-v-george-units-llc/",
+      "attorney": "",
+      "caseName": "Pichardo v. George Units LLC",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01926"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840324,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 152229/21; Appeal No. 5388; Case No. 2024-04741",
+      "docket_id": 73171521,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:51.822480Z",
+        "date_created": "2026-04-09T21:11:19.935183Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            5804551,
+            6086121,
+            8406126,
+            9872803
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01926.htm",
+          "id": 11307668,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/pichardo_v._george_units_llc.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:36.840004Z",
+            "date_created": "2026-04-09T21:11:19.957526Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "e175eeeb7d52ad83e89a939cba2028b1fb9b7c8b",
+          "snippet": "Pichardo v  George Units LLC (2026 NY Slip Op 01926)\n\n\n\n\n\nPichardo v  George Units LLC\n\n\n2026 NY Slip Op 01926\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\nThis o",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307668
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10840323/ravelo-v-rxr-32-old-slip-owner-llc/",
+      "attorney": "",
+      "caseName": "Ravelo v. RXR 32 Old Slip Owner, LLC",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01927"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10840323,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 157980/20; Appeal No. 6236; Case No. 2024-06965",
+      "docket_id": 73171520,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T21:11:51.029731Z",
+        "date_created": "2026-04-09T21:11:17.947825Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            3174314,
+            4680186,
+            5837749
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01927.htm",
+          "id": 11307667,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/ravelo_v._rxr_32_old_slip_owner_llc.html",
+          "meta": {
+            "timestamp": "2026-04-09T21:12:43.077854Z",
+            "date_created": "2026-04-09T21:11:17.997325Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "ee3cfbb1edba30480e49ff8632e9918ede6a49d5",
+          "snippet": "Ravelo v RXR 32 Old Slip Owner, LLC (2026 NY Slip Op 01927)\n\n\n\n\n\nRavelo v RXR 32 Old Slip Owner, LLC\n\n\n2026 NY Slip Op 01927\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307667
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10839967/people-ex-rel-bleecker-v-imperati/",
+      "attorney": "",
+      "caseName": "People ex rel. Bleecker v. Imperati",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01931"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10839967,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "2026-02908",
+      "docket_id": 73170427,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T20:14:40.701003Z",
+        "date_created": "2026-04-09T20:14:40.551467Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01931.htm",
+          "id": 11307311,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/people_ex_rel._bleecker_v._imperati.html",
+          "meta": {
+            "timestamp": "2026-04-09T20:14:43.157233Z",
+            "date_created": "2026-04-09T20:14:40.596244Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "824fb1034aa61c835d84f5cd7af641fb7d59cebe",
+          "snippet": "People ex rel. Bleecker v Imperati (2026 NY Slip Op 01931)\n\n\n\n\n\nPeople ex rel. Bleecker v Imperati\n\n\n2026 NY Slip Op 01931\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, Second Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307311
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    {
+      "absolute_url": "/opinion/10839966/silverman-v-pret-a-manger-usa-ltd/",
+      "attorney": "",
+      "caseName": "Silverman v. Pret a Manger (USA) Ltd.",
+      "caseNameFull": "",
+      "citation": [
+        "2026 NY Slip Op 01929"
+      ],
+      "citeCount": 0,
+      "cluster_id": 10839966,
+      "court": "Appellate Division of the Supreme Court of the State of New York",
+      "court_citation_string": "N.Y. App. Div.",
+      "court_id": "nyappdiv",
+      "court_jurisdiction": "SA",
+      "dateArgued": null,
+      "dateFiled": "2026-03-31",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Index No. 811460/24; Appeal No. 6245; Case No. 2025-03177",
+      "docket_id": 73170409,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2026-04-09T20:12:25.002018Z",
+        "date_created": "2026-04-09T20:12:24.192706Z",
+        "score": {
+          "bm25": null
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            4013764,
+            5767216,
+            5977334,
+            6080463,
+            9736512
+          ],
+          "download_url": "http://www.nycourts.gov/reporter/3dseries/2026/2026_01929.htm",
+          "id": 11307310,
+          "joined_by_ids": [],
+          "local_path": "html/2026/03/31/silverman_v._pret_a_manger_usa_ltd..html",
+          "meta": {
+            "timestamp": "2026-04-09T20:12:33.298959Z",
+            "date_created": "2026-04-09T20:12:24.225881Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "f93c6d5863af83bbccf1def8706278038b02099b",
+          "snippet": "Silverman v Pret a Manger (USA) Ltd. (2026 NY Slip Op 01929)\n\n\n\n\n\nSilverman v Pret a Manger (USA) Ltd.\n\n\n2026 NY Slip Op 01929\n\n\nDecided on March 31, 2026\n\n\nAppellate Division, First Department\n\n\n\nPublished by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431.\n\n\n",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        11307310
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "emails": {
+    "coz.elliot@dorsey.com": {
+      "reason": "Duplicate sends: Sent 3x \u2014 Richmond Global Compass Fund v. Nascimen",
+      "added": "2026-04-15"
+    },
+    "info@rosenbergllp.com": {
+      "reason": "Duplicate sends: Sent 3x \u2014 Hildreth Real Estate v. Learned Hands Ct",
+      "added": "2026-04-15"
+    },
+    "charles@cuneolegal.com": {
+      "reason": "Duplicate sends: Sent 2x \u2014 Deutsche Bank Natl. Trust Co. v Groder",
+      "added": "2026-04-15"
+    },
+    "hectorlionellee@gmail.com": {
+      "reason": "Duplicate sends: Sent 2x \u2014 Ankrom v. Williamson Flying Club, Inc.",
+      "added": "2026-04-15"
+    },
+    "az@zipilaw.com": {
+      "reason": "Duplicate sends: Sent 2x \u2014 Matter of Ment v. Onondaga County Comm.",
+      "added": "2026-04-15"
+    },
+    "jmancuso@mancusobrightman.com": {
+      "reason": "Duplicate sends: Sent 2x + domain doesn't exist \u2014 Rochester Police Locust Club v. City of ",
+      "added": "2026-04-15"
+    }
+  },
+  "domains": {},
+  "updated": "2026-04-15 13:11"
+}

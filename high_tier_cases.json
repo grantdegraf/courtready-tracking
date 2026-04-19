@@ -1,0 +1,3855 @@
+[
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Perez v ZZZ Carpentry, Inc.",
+    "citation": "2026 NY Slip Op 02293",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 107,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "insurance",
+      "summary judgment",
+      "contract",
+      "breach"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02293.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Sagaille v Kwik Realty LLC",
+    "citation": "2026 NY Slip Op 02298",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 107,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02298.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Dilligard v City of New York",
+    "citation": "2026 NY Slip Op 02247",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 99,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02247.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Seecharan v Patel",
+    "citation": "2026 NY Slip Op 02300",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 99,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02300.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Shelby Inv. Holdings LLC v Taveras",
+    "citation": "2026 NY Slip Op 02301",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 99,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02301.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_slipop",
+    "case_name": "Amancha v 720-730 Fort Wash. Ave. Owners Corp.",
+    "caption": "Amancha v 720-730 Fort Wash. Ave. Owners Corp.",
+    "citation": "2026 NY Slip Op 02196",
+    "slip_op_num": "02196",
+    "index_no": "159285/20",
+    "appeal_no": "6350",
+    "court": "Appellate Division of the Supreme Court of the State of New York",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 95,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "Labor Law \u00a7240(1) SJ granted for plaintiff on appeal \u2014 defendants now face liability",
+      "Third-party indemnification cross-claims resolved; TRB cross-claim dismissed",
+      "Case remanded to Supreme Court NY County on remaining damages issues"
+    ],
+    "timing_note": "Fresh decision \u2014 not yet on CourtListener. Check nycourts.gov for full text.",
+    "snippet": "",
+    "opinion_text": "",
+    "opinion_html_url": "",
+    "url": "https://nycourts.gov/reporter/3dseries/2026/2026_02196.htm",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": false,
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "indemnification",
+      "breach of contract"
+    ],
+    "attorney_firms": [
+      "Wilson Elser Moskowitz Edelman & Dicker LLP",
+      "Gorayeb & Associates, P.C."
+    ],
+    "notes": "Labor Law \u00a7240(1) construction fall \u2014 plaintiff wins SJ on liability on appeal. High outreach value to defense counsel (Wilson Elser)."
+  },
+  {
+    "source": "nycourts_slipop",
+    "case_name": "Jover v 1540 Second Realty, LLC",
+    "caption": "Jover v 1540 Second Realty, LLC",
+    "citation": "2026 NY Slip Op 02202",
+    "slip_op_num": "02202",
+    "index_no": "21334/16",
+    "appeal_no": "6344",
+    "court": "Appellate Division of the Supreme Court of the State of New York",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 95,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "Labor Law \u00a7240(1) SJ reversed \u2014 plaintiff now wins on liability; case proceeds to damages",
+      "Third-party indemnification claims against Alba Services remain live",
+      "Defense must now defend damages at trial in Supreme Court Bronx County"
+    ],
+    "timing_note": "Fresh decision \u2014 not yet on CourtListener. Check nycourts.gov for full text.",
+    "snippet": "",
+    "opinion_text": "",
+    "opinion_html_url": "",
+    "url": "https://nycourts.gov/reporter/3dseries/2026/2026_02202.htm",
+    "attorney_name": "Douglas Rosenzweig",
+    "attorney_email": "doug@frlawpllc.com",
+    "email": "",
+    "needs_enrichment": false,
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "indemnification"
+    ],
+    "attorney_firms": [
+      "Hecht Kleeger & Damashek, P.C.",
+      "O'Toole Scrivo, LLC",
+      "Fuchs Rosenzweig PLLC"
+    ],
+    "notes": "Labor Law \u00a7240(1) construction injury reversal \u2014 plaintiff wins liability on appeal. Top-tier outreach target for defense (O'Toole Scrivo) and third-party counsel.",
+    "attorney_phone": "(646) 760-5445",
+    "research_notes": "Resolved via firm website (Batch 1)"
+  },
+  {
+    "source": "nycourts_slipop",
+    "case_name": "Lardiere v Site 6 Dsa Owner LLC",
+    "caption": "Lardiere v Site 6 Dsa Owner LLC",
+    "citation": "2026 NY Slip Op 02204",
+    "slip_op_num": "02204",
+    "index_no": "153260/18, 595818/18, 595217/20, 596072/21, 595014/24",
+    "appeal_no": "6369-6370",
+    "court": "Appellate Division of the Supreme Court of the State of New York",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 95,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "Complex multi-party construction case (Site 6/DSA, NYU Langone, Hunter Roberts) \u2014 Labor Law \u00a7240(1) issues partially resolved on appeal",
+      "Gil-Bar Industries cross-appeal on indemnification claims",
+      "Remaining Labor Law and negligence issues proceed in Supreme Court NY County"
+    ],
+    "timing_note": "Fresh decision \u2014 not yet on CourtListener. Check nycourts.gov for full text.",
+    "snippet": "",
+    "opinion_text": "",
+    "opinion_html_url": "",
+    "url": "https://nycourts.gov/reporter/3dseries/2026/2026_02204.htm",
+    "attorney_name": "Martin B. Adams",
+    "attorney_email": "madams@dopfnyc.com",
+    "email": "",
+    "needs_enrichment": false,
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "indemnification"
+    ],
+    "attorney_firms": [
+      "DOPF, P.C."
+    ],
+    "notes": "Large multi-party construction site injury \u2014 Labor Law \u00a7240(1), \u00a7200, and indemnification. High value due to complexity and number of parties.",
+    "attorney_phone": "212-330-0210",
+    "research_notes": "Corrected counsel from Peckar & Abramson to DOPF, P.C. (Batch 1)"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Benjamin v LaSalle Bank, N.A.",
+    "citation": "2026 NY Slip Op 02094",
+    "slip_op_num": "02094",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 95,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02094.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "PM Law P.C",
+        "attorney_name": "Pankaj Malik",
+        "role": "appellant-respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Pankaj Malik",
+    "attorney_email": "malik@pmlawpcny.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Four RH Corp. v R&N Realty Holding, Inc.",
+    "citation": "2026 NY Slip Op 02105",
+    "slip_op_num": "02105",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 95,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02105.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Borchert & LaSpina, P.C",
+        "attorney_name": "Edward A. Vincent",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Edward A. Vincent",
+    "attorney_email": "evincent@blpcny.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Simone v Colin Dev., LLC",
+    "citation": "2026 NY Slip Op 02143",
+    "slip_op_num": "02143",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "denied",
+    "score": 95,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "contract",
+      "negligence",
+      "personal injury"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02143.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Ahmuty, Demers & McManus",
+        "attorney_name": "Nicholas P. Calabria",
+        "role": "respondent-appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Nicholas P. Calabria",
+    "attorney_email": "ncalabria@admlaw.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Weiss v Fran Corp.",
+    "citation": "2026 NY Slip Op 02147",
+    "slip_op_num": "02147",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 95,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "contract",
+      "breach",
+      "negligence",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02147.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Goldstein & Goldstein, P.C",
+        "attorney_name": "Benjamin S. Goldstein",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Benjamin S. Goldstein",
+    "attorney_email": "bgoldstein@ggpilaw.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "U.S. Bank, N.A. v Benjamin",
+    "citation": "2026 NY Slip Op 02146",
+    "slip_op_num": "02146",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "vacated",
+    "score": 94,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02146.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "PM Law P.C",
+        "attorney_name": "Pankaj Malik",
+        "role": "appellant-respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Pankaj Malik",
+    "attorney_email": "malik@pmlawpcny.com"
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Pepe v 405 Diner Corp.",
+    "citation": "2026 NY Slip Op 02047",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 94,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02047.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Ash Dev., LLC v Fidelity Natl. Title Ins. Co.",
+    "citation": "2026 NY Slip Op 02091",
+    "slip_op_num": "02091",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "modified",
+    "score": 93,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02091.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "dismissed",
+    "attorney_firms": [
+      {
+        "firm": "Rosenberg Calica Birney Liebman & Ross LLP",
+        "attorney_name": "Robert M. Calica",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Robert M. Calica",
+    "attorney_email": "rcalica@rosenbergllp.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Citibank, N.A. v Yanling Wu",
+    "citation": "2026 NY Slip Op 02101",
+    "slip_op_num": "02101",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 93,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02101.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Robertson, Anschutz, Schneid, Crane & Partners, PLLC",
+        "attorney_name": "Joseph F. Battista",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Joseph F. Battista",
+    "attorney_email": "jbattista@raslaw.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Star201, LLC v Martinez",
+    "citation": "2026 NY Slip Op 02144",
+    "slip_op_num": "02144",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 93,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02144.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Twyla Cater",
+        "attorney_name": "Jennifer N. Levy",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Jennifer N. Levy"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Wells Fargo Bank, N.A. v George",
+    "citation": "2026 NY Slip Op 02306",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 93,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02306.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Nationstar Mtge., LLC v Ramnarine",
+    "citation": "2026 NY Slip Op 02118",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 93,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02118.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Brener v Queens Blvd. Extended Care Facility Corp.",
+    "citation": "2026 NY Slip Op 02240",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 92,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02240.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Ferreras v NRT N.Y. LLC",
+    "citation": "2026 NY Slip Op 02253",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 92,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02253.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Gabriel v 130 E. Sunrise Realty, LLC",
+    "citation": "2026 NY Slip Op 02255",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 92,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02255.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Schiller v Sunharbor Acquisition I, LLC",
+    "citation": "2026 NY Slip Op 02297",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 92,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment",
+      "contract",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02297.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_slipop",
+    "case_name": "Interbar Fabricators LLC v C.B. Contr. Corp.",
+    "caption": "Interbar Fabricators LLC v C.B. Contr. Corp.",
+    "citation": "2026 NY Slip Op 02201",
+    "slip_op_num": "02201",
+    "index_no": "655852/21",
+    "appeal_no": "6358-6359",
+    "court": "Appellate Division of the Supreme Court of the State of New York",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 91,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "$1,489,769.35 judgment against E.E. Cruz affirmed \u2014 Cruz likely to seek leave to appeal",
+      "Multiple surety/insurance defendants (Liberty Mutual, Travelers, Fidelity & Deposit, Federal Insurance, Continental) \u2014 appeals dismissed as to them",
+      "CBC breach of contract claim upheld; Cruz counterclaim dismissed"
+    ],
+    "timing_note": "Fresh decision \u2014 not yet on CourtListener. Check nycourts.gov for full text.",
+    "snippet": "",
+    "opinion_text": "",
+    "opinion_html_url": "",
+    "url": "https://nycourts.gov/reporter/3dseries/2026/2026_02201.htm",
+    "attorney_name": "",
+    "attorney_email": "cbletsch@pecklaw.com",
+    "email": "",
+    "needs_enrichment": false,
+    "keywords": [
+      "construction",
+      "contract",
+      "breach of contract",
+      "summary judgment",
+      "indemnification",
+      "insurance"
+    ],
+    "attorney_firms": [
+      "Peckar & Abramson, P.C.",
+      "Nossaman LLP"
+    ],
+    "notes": "Major construction contract dispute \u2014 $1.49M judgment affirmed. Multiple insurance carriers involved. High outreach value to Peckar & Abramson (losing side)."
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Arrigo",
+    "citation": "2026 NY Slip Op 02102",
+    "slip_op_num": "02102",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "modified",
+    "score": 91,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02102.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "dismissed",
+    "attorney_firms": [
+      {
+        "firm": "The Ranalli Law Group, PLLC",
+        "attorney_name": "Ernest E. Ranalli",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Ernest E. Ranalli",
+    "attorney_email": "eranalli@ranallilawgroup.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Vera v Xolle Demo LLC",
+    "caption": "Vera v Xolle Demo LLC",
+    "citation": "2026 NY Slip Op 02232",
+    "slip_op_num": "02232",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 90,
+    "priority_score": 90,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02232.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Rubin Law, PLLC",
+        "attorney_name": "Denise A. Rubin",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_name": "Denise A. Rubin",
+    "attorney_email": "drubin@rubindivorcelaw.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "McIntyre v FNY GP LLC",
+    "caption": "McIntyre v FNY GP LLC",
+    "citation": "2026 NY Slip Op 02157",
+    "slip_op_num": "02157",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 90,
+    "priority_score": 90,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "lease",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02157.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Miller, Leiby & Associates, P.C",
+        "attorney_name": "David P. Gillett",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "David P. Gillett",
+    "attorney_email": "dgillett@millerleiby.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Palma",
+    "citation": "2026 NY Slip Op 02103",
+    "slip_op_num": "02103",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 89,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02103.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "McCabe Weisberg & Conway, LLC",
+        "attorney_name": "Jamie C. Krapf",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Jamie C. Krapf",
+    "attorney_email": "jkrapf@mwc-law.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Tommy NG v Figueroa",
+    "caption": "Tommy NG v Figueroa",
+    "citation": "2026 NY Slip Op 02210",
+    "slip_op_num": "02210",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 88,
+    "priority_score": 88,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "insurance",
+      "negligence"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02210.shtml",
+    "attorney_firms": [],
+    "needs_enrichment": true,
+    "ruling_direction": "unknown"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Delajon Realty Corp. v I&D Glatt 2, Inc.",
+    "citation": "2026 NY Slip Op 02248",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 88,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "lease"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02248.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Carafello v Ruvo",
+    "citation": "2026 NY Slip Op 02097",
+    "slip_op_num": "02097",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 87,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "malpractice"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02097.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "O'Connor McGuinness Conte Doyle Oleson Watson & Loftus, LLP",
+        "attorney_name": "Heather Haralambides",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Heather Haralambides",
+    "attorney_email": "hharalambides@omcdoc.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Wilmington Trust, N.A. v Delfeus",
+    "citation": "2026 NY Slip Op 02148",
+    "slip_op_num": "02148",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "vacated",
+    "score": 87,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02148.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Biolsi Law Group, P.C",
+        "attorney_name": "Steven Alexander Biolsi",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Steven Alexander Biolsi",
+    "attorney_email": "sbiolsi@biolsilawgroup.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Romero v Evergreen Gardens II, LLC",
+    "citation": "2026 NY Slip Op 02295",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 87,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02295.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Wesco Ins. Co. v Nunez Dental Servs., P.C.",
+    "caption": "Wesco Ins. Co. v Nunez Dental Servs., P.C.",
+    "citation": "2026 NY Slip Op 02082",
+    "slip_op_num": "02082",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 86,
+    "priority_score": 86,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02082.shtml",
+    "attorney_firms": [
+      {
+        "firm": "The Casas Law Firm, P.C",
+        "attorney_name": "John V. Golaszewski",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "John V. Golaszewski",
+    "attorney_email": "jgolaszewski@casaslawfirm.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "J.A. v City of New York",
+    "citation": "2026 NY Slip Op 02084",
+    "slip_op_num": "02084",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "modified",
+    "score": 86,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02084.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_firms": [
+      {
+        "firm": "Jonathan D'Agostino & Associates, P.C",
+        "attorney_name": "Edward J. Pavia",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "attorney_name": "Edward J. Pavia",
+    "attorney_email": "epavia@daglawteam.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Youngblood v Jallow",
+    "citation": "2026 NY Slip Op 01981",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 86,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_01981.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Ramaj v Franciosa Complex, LLC",
+    "caption": "Ramaj v Franciosa Complex, LLC",
+    "citation": "2026 NY Slip Op 02222",
+    "slip_op_num": "02222",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02222.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Peirce & Salvato PLLC",
+        "attorney_name": "Richard A. Salvato",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Richard A. Salvato",
+    "attorney_email": "rsalvato@peircesalvato.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Vargas v ESRT Empire State Bldg., LLC",
+    "caption": "Vargas v ESRT Empire State Bldg., LLC",
+    "citation": "2026 NY Slip Op 02231",
+    "slip_op_num": "02231",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02231.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Ahmuty, Demers & McManus",
+        "attorney_name": "Kevin J. Murtagh",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Kevin J. Murtagh",
+    "attorney_email": "kmurtagh@admlaw.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Zurich Am. Ins. Co. v 56th & Park (NY) Owner, LLC",
+    "caption": "Zurich Am. Ins. Co. v 56th & Park (NY) Owner, LLC",
+    "citation": "2026 NY Slip Op 02234",
+    "slip_op_num": "02234",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "construction",
+      "insurance",
+      "contract",
+      "breach",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02234.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Hogan & Cassell, LLP",
+        "attorney_name": "Michael Cassell",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Michael Cassell",
+    "attorney_email": "mcassell@hogancassell.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Azizy v Hunts Point Terminal Produce Coop. Assn., Inc.",
+    "caption": "Azizy v Hunts Point Terminal Produce Coop. Assn., Inc.",
+    "citation": "2026 NY Slip Op 02054",
+    "slip_op_num": "02054",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02054.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Abrams, Gorelick, Friedman & Jacobson, LLP",
+        "attorney_name": "Steven DiSiervi",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_name": "Steven DiSiervi",
+    "attorney_email": "sdisiervi@agfjlaw.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Gonzalez v 60-74 Gansevoort St. LLC",
+    "caption": "Gonzalez v 60-74 Gansevoort St. LLC",
+    "citation": "2026 NY Slip Op 02061",
+    "slip_op_num": "02061",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02061.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Gallo Vitucci Klar LLP",
+        "attorney_name": "Andrew C. Kaye",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Andrew C. Kaye",
+    "attorney_email": "akaye@gvlaw.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Jadan v 414 Gerard Owner, LLC",
+    "caption": "Jadan v 414 Gerard Owner, LLC",
+    "citation": "2026 NY Slip Op 02063",
+    "slip_op_num": "02063",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02063.shtml",
+    "attorney_firms": [
+      {
+        "firm": "BBC Law, LLP",
+        "attorney_name": "Veronica A. Rozo",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Veronica A. Rozo",
+    "attorney_email": "vrozo@bbclawfirm.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Meyer v New York Lessee LLC",
+    "caption": "Meyer v New York Lessee LLC",
+    "citation": "2026 NY Slip Op 02068",
+    "slip_op_num": "02068",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "contract",
+      "breach",
+      "lease",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02068.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Sullivan Papain Block McManus Coffinas & Cannavo, P.C",
+        "attorney_name": "Brian J. Shoot",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Brian J. Shoot",
+    "attorney_email": "bshoot@triallaw1.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Narvaez v 12 W. 31st St. Corp.",
+    "caption": "Narvaez v 12 W. 31st St. Corp.",
+    "citation": "2026 NY Slip Op 02069",
+    "slip_op_num": "02069",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "contract",
+      "breach",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02069.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Kerley, Walsh, Matera & Cinquemani, P.C",
+        "attorney_name": "Patrick J. Shelley",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_name": "Patrick J. Shelley",
+    "attorney_email": "pshelley@kerleywalsh.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "350 E. Houston St., LLC v Travelers Indem. Co. of Am.",
+    "caption": "350 E. Houston St., LLC v Travelers Indem. Co. of Am.",
+    "citation": "2026 NY Slip Op 02032",
+    "slip_op_num": "02032",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 85,
+    "priority_score": 85,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "insurance",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02032.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Law Office of Eric D. Feldman",
+        "attorney_name": "Evy L. Kazansky",
+        "role": "appellant-respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Evy L. Kazansky"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Balram v Fiyazuddeen",
+    "citation": "2026 NY Slip Op 02092",
+    "slip_op_num": "02092",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 85,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02092.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Shafer Partners, LLP",
+        "attorney_name": "Vincent A. Henry",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Vincent A. Henry",
+    "attorney_email": "VHenry@ShaferPartners.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Boyd v Village of Mamaroneck",
+    "citation": "2026 NY Slip Op 02239",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 85,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02239.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Haberman v Wertheimer",
+    "citation": "2026 NY Slip Op 02258",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 85,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "insurance",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02258.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Qiaoshang Intl. LLC v Bryant Park Funding 100, LLC",
+    "caption": "Qiaoshang Intl. LLC v Bryant Park Funding 100, LLC",
+    "citation": "2026 NY Slip Op 02221",
+    "slip_op_num": "02221",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 84,
+    "priority_score": 84,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02221.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Loeb & Loeb LLP",
+        "attorney_name": "David M. Satnick",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "David M. Satnick",
+    "attorney_email": "dsatnick@loeb.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Deutsche Bank Natl. Trust Co. v Washington",
+    "caption": "Deutsche Bank Natl. Trust Co. v Washington",
+    "citation": "2026 NY Slip Op 02058",
+    "slip_op_num": "02058",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 84,
+    "priority_score": 84,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02058.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Fein, Such, Kahn & Shepard, P.C",
+        "attorney_name": "Michael S. Hanusek",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "dismissed",
+    "attorney_name": "Michael S. Hanusek",
+    "attorney_email": "mhanusek@feinsuch.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Link Motion Inc. v DLA Piper LLP (us)",
+    "caption": "Link Motion Inc. v DLA Piper LLP (us)",
+    "citation": "2026 NY Slip Op 02066",
+    "slip_op_num": "02066",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 84,
+    "priority_score": 84,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "malpractice",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02066.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Gibson, Dunn & Crutcher LLP",
+        "attorney_name": "Nancy E. Hart",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Nancy E. Hart",
+    "attorney_email": "nhart@gibsondunn.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Diaz v Jhedrian Logistics Corp.",
+    "citation": "2026 NY Slip Op 02104",
+    "slip_op_num": "02104",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 84,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02104.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Jennifer S. Adams, PC",
+        "attorney_name": "Richard C. Ertel",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Richard C. Ertel"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "State of N.Y. ex rel. Phone Admin. Servs., Inc. v Verizon N.Y., Inc.",
+    "caption": "State of N.Y. ex rel. Phone Admin. Servs., Inc. v Verizon N.Y., Inc.",
+    "citation": "2026 NY Slip Op 02163",
+    "slip_op_num": "02163",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 83,
+    "priority_score": 83,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02163.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Sparacino PLLC",
+        "attorney_name": "Tejinder Singh",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Tejinder Singh",
+    "attorney_email": "tsingh@sparacinopllc.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Burstein v Watson",
+    "caption": "Burstein v Watson",
+    "citation": "2026 NY Slip Op 02055",
+    "slip_op_num": "02055",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 83,
+    "priority_score": 83,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02055.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Pryor Cashman LLP",
+        "attorney_name": "Ronnie Schindel",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Ronnie Schindel",
+    "attorney_email": "RSchindel@pryorcashman.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Efran v Efran",
+    "caption": "Efran v Efran",
+    "citation": "2026 NY Slip Op 02036",
+    "slip_op_num": "02036",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 83,
+    "priority_score": 83,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02036.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Dorf Nelson & Zauderer LLP",
+        "attorney_name": "Jonathan B. Nelson",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Jonathan B. Nelson",
+    "attorney_email": "jnelson@dorflaw.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Matter of Perlbinder v Perlbinder",
+    "caption": "Matter of Perlbinder v Perlbinder",
+    "citation": "2026 NY Slip Op 02048",
+    "slip_op_num": "02048",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 83,
+    "priority_score": 83,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02048.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Farrell Fritz, P.C",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback",
+        "attorney_name": "Becky Baek"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Becky Baek",
+    "attorney_email": "bbaek@farrellfritz.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Cinquemani v Money Source, Inc.",
+    "citation": "2026 NY Slip Op 02100",
+    "slip_op_num": "02100",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 83,
+    "tier": "HIGH",
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02100.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "firm": "Milman Labuda Law Group PLLC",
+        "attorney_name": "Michael C. Mul\u00c8",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Michael C. Mul\u00c8",
+    "attorney_email": "mmule@milmanlabudalaw.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Rios v Garbiras",
+    "citation": "2026 NY Slip Op 02123",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 83,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02123.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Harrell v CDE Air Conditioning Co., Inc.",
+    "citation": "2026 NY Slip Op 01899",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 83,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01899.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Shoo-In, LLC v Rivera",
+    "caption": "Shoo-In, LLC v Rivera",
+    "citation": "2026 NY Slip Op 02079",
+    "slip_op_num": "02079",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 82,
+    "priority_score": 82,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "breach",
+      "lease",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02079.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Hang & Associates, PLLC",
+        "attorney_name": "Ge Qu",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Ge Qu",
+    "attorney_email": "gqu@hanglaw.com"
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Haynes v NYC Health & Hosps. Corp.",
+    "citation": "2026 NY Slip Op 02039",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 82,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02039.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Sayar v 108 Meserole LLC",
+    "citation": "2026 NY Slip Op 01976",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 82,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_01976.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Seifert v Central Mgt., LLC",
+    "citation": "2026 NY Slip Op 01903",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 82,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01903.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Wolkow v Town of Pittsford",
+    "citation": "2026 NY Slip Op 01676",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "reversed",
+    "score": 82,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01676.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Gupta v Long Is. Jewish Med. Ctr.",
+    "citation": "2026 NY Slip Op 02106",
+    "slip_op_num": "02106",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "modified",
+    "score": 81,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "malpractice",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02106.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Michael Manoussos & Co PLLC",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Michael Manoussos",
+    "attorney_email": "info@mmlaw-pllc.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Matter of Rye Ridge Park, LLC v Village of Rye Brook",
+    "citation": "2026 NY Slip Op 02121",
+    "slip_op_num": "02121",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "denied",
+    "score": 81,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02121.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Silverberg Zalantis LLC",
+        "attorney_name": "Christie Tomm Addona",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Christie Tomm Addona",
+    "attorney_email": "Addona@szlawfirm.net"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Ellis v City of New York",
+    "caption": "Ellis v City of New York",
+    "citation": "2026 NY Slip Op 02059",
+    "slip_op_num": "02059",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 80,
+    "priority_score": 80,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02059.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Goldberg Segalla, LLP",
+        "attorney_name": "Adam S. Katz",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Adam S. Katz",
+    "attorney_email": "akatz@goldbergsegalla.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Speechio v Starbucks Corp.",
+    "caption": "Speechio v Starbucks Corp.",
+    "citation": "2026 NY Slip Op 02049",
+    "slip_op_num": "02049",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 80,
+    "priority_score": 80,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02049.shtml",
+    "attorney_firms": [
+      {
+        "firm": "McCormick & Priore, P.C",
+        "attorney_name": "Steven R. Gustavson",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Steven R. Gustavson",
+    "attorney_email": "sgustavson@mccormickpriore.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Bryant v Boston Props., Inc.",
+    "citation": "2026 NY Slip Op 02242",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 80,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02242.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Delara v Long Is. R.R.",
+    "citation": "2026 NY Slip Op 02246",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "modified",
+    "score": 80,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02246.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Viszolay v Khurana",
+    "citation": "2026 NY Slip Op 02305",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 80,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "personal injury",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02305.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Bianco v New York City Health & Hosps. Corp.",
+    "citation": "2026 NY Slip Op 02095",
+    "slip_op_num": "02095",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "reversed",
+    "score": 79,
+    "tier": "HIGH",
+    "keywords": [
+      "malpractice",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02095.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_firms": [
+      {
+        "attorney_name": "William Pager",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "William Pager",
+    "attorney_email": "info@pagerlaw.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Romas v County of Suffolk",
+    "citation": "2026 NY Slip Op 02142",
+    "slip_op_num": "02142",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "denied",
+    "score": 79,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "negligence"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02142.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_firms": [
+      {
+        "firm": "Wickham, Bressler & Geasa, P.C.",
+        "attorney_name": "Eric J. Bressler",
+        "role": "respondent",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback",
+        "note": "appellant is County Attorney (gov); targeting respondent private firm"
+      }
+    ],
+    "attorney_name": "Eric J. Bressler",
+    "attorney_email": "ebressler@wbglawyers.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "NYCTL 2019-A Trust v Westside Plaza Realty, LLC",
+    "citation": "2026 NY Slip Op 02126",
+    "slip_op_num": "02126",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "vacated",
+    "score": 79,
+    "tier": "HIGH",
+    "keywords": [
+      "foreclosure",
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02126.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Shiryak, Bowman, Anderson, Gill & Kadochnikov LLP",
+        "attorney_name": "Matthew J. Routh",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Matthew J. Routh",
+    "attorney_email": "mrouth@sbagk.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "American Tr. Ins. Co. v MZY Acupuncture, P.C.",
+    "citation": "2026 NY Slip Op 02236",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "vacated",
+    "score": 79,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02236.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "American Tr. Ins. Co. v Hackensack Surgery Ctr., LLC",
+    "citation": "2026 NY Slip Op 02235",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "vacated",
+    "score": 79,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02235.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Colorado Capital Invs. v. Taveras",
+    "caption": "Colorado Capital Invs. v. Taveras",
+    "citation": "2026 NY Slip Op 50306",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-03-13",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Colorado Capital Invs. v Taveras (2026 NY Slip Op 50306(U)) [*1] Colorado Capital Invs. v Taveras 2026 NY Slip Op 50306(U) [88 Misc 3d 131(A)] Decided on March 13, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on March 13, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Tisch, Perez, JJ</p><br>\n      \n    \n    <a href=\"/opinion/10840309/colorado-capital-invs-v-taveras/\">Original document</a>\n  \n\n",
+    "opinion_text": "Colorado Capital Invs. v Taveras (2026 NY Slip Op 50306(U))\n\n\n\n[*1]\n \n \n Colorado Capital Invs. v Taveras \n \n \n 2026 NY Slip Op 50306(U) [88 Misc 3d 131(A)] \n \n \n Decided on March 13, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau\npursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be\npublished in the printed Official Reports. \n \n \n\nDecided on March 13, 2026\n SUPREME COURT, APPELLATE TERM, FIRST\nDEPARTMENT\n\n PRESENT: James, P.J., Tisch, Perez, JJ.\n\n\n\n 570011/26\n\n Colorado Capital Investments, Successor in\nInterest to Discover, Plaintiff-Respondent,\n against Gabriela Taveras, Defendant-Appellant. \n\n\n\n\n Defendant appeals an order of the Civil Court of the City of New York, Bronx County\n(Jessica I. Bourbon, J.), dated October 10, 2024, which denied her motion to vacate a default\njudgment pursuant to CPLR 5015 (a) (4) and CPLR 5015 (a) (1). \n\n\n\n\n Per Curiam. \n Order (Jessica I. Bourbon, J.), dated October 10, 2024, reversed, without costs, defendant's\nmotion to vacate the default judgment is granted to the extent of setting the matter down for a\ntraverse hearing to determine whether defendant was properly served, and for further proceedings\nin accordance herewith. \n \"While a proper affidavit of a process server attesting to personal delivery . . . constitutes\nprima facie evidence of proper service, a sworn nonconclusory denial of service by a defendant is\nsufficient to dispute the veracity or content of the affidavit, requiring a traverse hearing\"\n( NYCTL 1998-1 Trust & Bank of NY v Rabinowitz , 7 AD3d 459, 460 [2004];\n see also Bank of Am., N.A. v Diaz , 160 AD3d 457, 458-459 [2018]). On this record,\ndefendant's affidavit and supporting documentary evidence raise a factual issue as to whether the\n\"affix and mail\" method of service was effectuated at the wrong apartment in the building where\ndefendant resided. \n Contrary to plaintiff's assertions, a motion pursuant to CPLR 5015 (a) (4) has ",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/03/13/colorado_capital_invs._v._taveras_2.html",
+    "url": "https://www.courtlistener.com/opinion/10840309/colorado-capital-invs-v-taveras/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Schweizer v. Anderson-Gomez",
+    "caption": "Schweizer v. Anderson-Gomez",
+    "citation": "2026 NY Slip Op 50166",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-02-18",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Schweizer v Anderson-Gomez (2026 NY Slip Op 50166(U)) [*1] Schweizer v Anderson-Gomez 2026 NY Slip Op 50166(U) Decided on February 18, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on February 18, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Brigantti, Alpert, JJ. 571461/25 William</p><br>\n      \n    \n    <a href=\"/opinion/10796380/schweizer-v-anderson-gomez/\">Original document</a>\n  \n\n",
+    "opinion_text": "Schweizer v Anderson-Gomez (2026 NY Slip Op 50166(U))\n\n\n\n[*1]\n \n \n Schweizer v Anderson-Gomez \n \n \n 2026 NY Slip Op 50166(U) \n \n \n Decided on February 18, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be published in the printed Official Reports. \n \n \n\nDecided on February 18, 2026\n SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT\n\n PRESENT: James, P.J., Brigantti, Alpert, JJ.\n\n\n\n 571461/25\n\n William Schweizer III Trustee, U/W William Schweizer a/k/a William E. Schweizer dated January 24, 1998, Petitioner-Landlord-Appellant, \n against Kay Anderson-Gomez a/k/a Bianka Gomez, Respondent-Tenant-Respondent, and \"John Doe,\" \"Jane Doe,\" Respondents-Undertenants. \n\n\n\n\n Landlord appeals from an order of the Civil Court of the City of New York, New York County (Alberto M. Gonzalez, J.), entered on or about June 28, 2024, after inquest, which dismissed the petition in a holdover summary proceeding. \n\n\n\n\n Per Curiam. \n Order (Alberto M. Gonzalez, J.), entered on or about June 28, 2024, reversed, without costs, petition reinstated, and matter remanded for a new inquest. \n The inquest court should not have dismissed the holdover petition. Having defaulted, respondents are deemed to have admitted all traversable allegations in the petition ( AFF-WHGA MN-11E, LP v Wiggins , 87 Misc 3d 129 [A], 2025 NY Slip Op 51593[U] [App Term, 1st Dept 2025]). The dismissal order, premised upon grounds not raised at the inquest, such as discrepancies in the name of the nonappearing tenant in various documents, deprived landlord of notice and an opportunity to be heard ( see Misicki v Caradonna , 12 NY3d 511, 519 [2009]). Since landlord was not offered an opportunity to explain the discrepancies, we remand for a new inquest. We also take judicial notice of undertenants deposition testimony (NYSCEF Doc. No. 30;  see Juman v Cape Church Assoc., LLC , 234 AD3d 551, 552 [",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/02/18/schweizer_v._anderson-gomez_1.html",
+    "url": "https://www.courtlistener.com/opinion/10796380/schweizer-v-anderson-gomez/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Summer P.T., P.C. v. MVAIC",
+    "caption": "Summer P.T., P.C. v. MVAIC",
+    "citation": "2026 NY Slip Op 50213",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-02-13",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>&lt;div&gt;Summer P.T., P.C. v MVAIC (2026 NY Slip Op 50213(U)) [*1] &lt;table align=&quot;center&quot;&gt; &lt;tbody&gt;&lt;tr&gt; &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Summer P.T., P.C. v MVAIC&lt;/b&gt;&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td align=&quot;center&quot;&gt;2026 NY Slip Op 50213(U)&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td align=&quot;center&quot;&gt;Decided on February 13, 2026&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td align=&quot;center&quot;&gt;Appellate Term, Second D</p><br>\n      \n    \n    <a href=\"/opinion/10799740/summer-pt-pc-v-mvaic/\">Original document</a>\n  \n\n",
+    "opinion_text": "Summer P.T., P.C. v MVAIC (2026 NY Slip Op 50213(U))\n\n\n\n[*1]\n \n \n Summer P.T., P.C. v MVAIC \n \n \n 2026 NY Slip Op 50213(U) \n \n \n Decided on February 13, 2026 \n \n \n Appellate Term, Second Department \n \n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be published in the printed Official Reports. \n \n \n\nDecided on February 13, 2026\n SUPREME COURT, APPELLATE TERM, SECOND DEPARTMENT, 2d, 11th and 13th JUDICIAL DISTRICTS \n PRESENT: : WAVNY TOUSSAINT, P.J., MARINA CORA MUNDY, LISA S. OTTLEY, JJ\n\n\n\n 2025-986 K C\n\n Summer P.T., P.C., as Assignee of Cruz, Anibal, Respondent, \n against MVAIC, Appellant.  \n\n\n\n \nMarshall & Marshall, PLLC (Angelique Evangelista and Frank D'Esposito of counsel), for appellant.\nThe Rybak Firm, PLLC (Richard F. Rozhik of counsel), for respondent.\n \n Appeal from an order of the Civil Court of the City of New York, Kings County (Sandra E. Roper, J.), entered March 13, 2025. The order denied defendant's motion for summary judgment dismissing the complaint. \n\n\n\n\n ORDERED that the order is reversed, with $30 costs, and defendant's motion for summary judgment dismissing the complaint is granted. \n In this action by a provider to recover assigned first-party no-fault benefits, defendant Motor Vehicle Accident Indemnification Corporation (sued herein as MVAIC) appeals from an order of the Civil Court (Sandra E. Roper, J.) which denied MVAIC's motion for summary judgment dismissing the complaint. \n For the reasons stated in  Harmonized Acupuncture, as Assignee of Hopkins, Jadiah v MVAIC  (\u00e2\u0080\u0094 Misc 3d \u00e2\u0080\u0094, 2026 NY Slip Op \u00e2\u0080\u0094 [appeal No. 2025-984 K C], decided herewith), the order is reversed and defendant's motion for summary judgment dismissing the complaint is granted. \n TOUSSAINT, P.J., MUNDY and OTTLEY, JJ., concur. \n ENTER: Jennifer Chan Chief Clerk Decision Date: February 13, 2026 \n\n\n \n\n\n\n \n\n\n",
+    "opinion_html_url": "https://storage.courtlistener.com/txt/2026/02/13/summer_p.t._p.c._v._mvaic_1.txt",
+    "url": "https://www.courtlistener.com/opinion/10799740/summer-pt-pc-v-mvaic/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Matter of Russell v. Town of Mount Pleasant, N.Y.",
+    "caption": "Matter of Russell v. Town of Mount Pleasant, N.Y.",
+    "citation": "2026 NY Slip Op 00966",
+    "court": "New York Court of Appeals",
+    "court_id": "ny",
+    "decision_date": "2026-02-19",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Matter of Russell v Town of Mount Pleasant, N.Y. (2026 NY Slip Op 00966) Matter of Russell v Town of Mount Pleasant, N.Y. 2026 NY Slip Op 00966 Decided on February 19, 2026 Court of Appeals Rivera, J. Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and subject to revision before publication in the Official Reports. Decided on February 19, 2026 No. 6 [*1]In the Matter of James C. Russell, Respondent, vTown of Mount</p><br>\n      \n    \n    <a href=\"/opinion/10796379/matter-of-russell-v-town-of-mount-pleasant-ny/\">Original document</a>\n  \n\n",
+    "opinion_text": "Matter of Russell v Town of Mount Pleasant, N.Y. (2026 NY Slip Op 00966)\n\n\n\n \n \n Matter of Russell v Town of Mount Pleasant, N.Y. \n \n \n 2026 NY Slip Op 00966 \n \n \n Decided on February 19, 2026 \n \n \n Court of Appeals \n \n \n Rivera, J. \n \n\n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and subject to revision before publication in the Official Reports. \n \n \n \nDecided on February 19, 2026\n \n No. 6 \n\n [*1]In the Matter of James C. Russell, Respondent,\n v Town of Mount Pleasant, New York, Appellant.\n \n \n Darius P. Chafizadeh, for appellant. \n James C. Russell, for respondent.  \n New York State Association of Towns, New York State Conference of Mayors & Municipal Officials, New York Coalition for Open Government, Inc., amici curiae. \n \n\n \nRIVERA, J.\n\n\n The issue on appeal is whether respondent Town of Mount Pleasant (the Town) properly denied a request under the Freedom of Information Law (FOIL) to disclose the individual names and corresponding email addresses of all subscribers to the Town's online news alert system. We conclude that the Town established that the privacy interests in keeping the information confidential are weighty, and that disclosure of the requested records would serve no public interest. Accordingly, the Town properly denied the FOIL request on the basis that disclosure would constitute an unwarranted invasion of personal privacy. Therefore we reverse the Appellate Division's order. I. \n The Town uses a notification system called \"E-news\" to send subscribers email alerts regarding news, updates, or announcements relating to the Town. Petitioner James Russell submitted a FOIL request to the Town seeking disclosure of the names and email addresses of all residents of the Town who subscribe to E-news. Petitioner's FOIL request relied on the Appellate Division's decision in  Matter of Livson v Town of Greenburgh , which held that a neighboring town was required under FOIL to disclos",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/02/19/matter_of_russell_v._town_of_mount_pleasant_n.y._1.html",
+    "url": "https://www.courtlistener.com/opinion/10796379/matter-of-russell-v-town-of-mount-pleasant-ny/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Beadell v. Eros Mgt. Realty LLC",
+    "caption": "Beadell v. Eros Mgt. Realty LLC",
+    "citation": "2026 NY Slip Op 00962",
+    "court": "New York Court of Appeals",
+    "court_id": "ny",
+    "decision_date": "2026-02-19",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Beadell v Eros Mgt. Realty LLC (2026 NY Slip Op 00962) Beadell v Eros Mgt. Realty LLC 2026 NY Slip Op 00962 Decided on February 19, 2026 Court of Appeals Cannataro, J. Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and subject to revision before publication in the Official Reports. Decided on February 19, 2026 No. 11 [*1]Virginia Beadell et al., Appellants, vEros Management Realty LLC, et al., Respondents, et al</p><br>\n      \n    \n    <a href=\"/opinion/10809783/beadell-v-eros-mgt-realty-llc/\">Original document</a>\n  \n\n",
+    "opinion_text": "Beadell v Eros Mgt. Realty LLC (2026 NY Slip Op 00962)\n\n\n\n \n \n Beadell v Eros Mgt. Realty LLC \n \n \n 2026 NY Slip Op 00962 \n \n \n Decided on February 19, 2026 \n \n \n Court of Appeals \n \n \n Cannataro, J. \n \n\n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and subject to revision before publication in the Official Reports. \n \n \n \nDecided on February 19, 2026\n \n No. 11 \n\n [*1]Virginia Beadell et al., Appellants,\n v Eros Management Realty LLC, et al., Respondents, et al., Defendants.\n \n \n Brian J. Issac, for appellants. \n Jessica L. Smith, for respondents.  \n The Hotel Association of New York City et al., amici curiae. \n \n\n \nCANNATARO, J.\n\n\n The question we must answer on this appeal is whether defendants, the owner and operator of a hotel, assumed a duty of care to a suicidal hotel guest by agreeing to requests from family members, first, to check on him in his hotel room and, second, to immediately call for emergency assistance. As to the first part, we hold that any duty defendants may have assumed was satisfied. As to the second, we hold that defendants did not assume a duty to decedent under the circumstances. \n In May 2017, decedent was a guest at a hotel in Midtown Manhattan. On the evening of May 26, decedent exchanged text messages with his wife, who was located in Nebraska, in which he expressed that he intended to end his life. Decedent's wife then contacted decedent's sister, who was located in [*2]Minnesota, for assistance  [FN1] . Since neither woman knew what hotel decedent was staying in, decedent's sister called her mother, who was also located in Nebraska, to learn his exact location. At 6:40 p.m., [FN2]  after the mother provided the hotel's name and phone number, decedent's sister called the hotel's front desk. The sister told the front desk clerk that she was concerned decedent might be suicidal, as he had sent a photo of himself looking down from a ledge, and asked that they check",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/02/19/beadell_v._eros_mgt._realty_llc_2.html",
+    "url": "https://www.courtlistener.com/opinion/10809783/beadell-v-eros-mgt-realty-llc/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Scaglia v Haart",
+    "caption": "Scaglia v Haart",
+    "citation": "2026 NY Slip Op 02164",
+    "slip_op_num": "02164",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 78,
+    "priority_score": 78,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02164.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Law Office of Alexander Sakin, LLC",
+        "attorney_name": "Alexander Sakin",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Alexander Sakin",
+    "attorney_email": "alex@sakin-law.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Bayview Loan Servicing, LLC v Chechetkin",
+    "citation": "2026 NY Slip Op 02237",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 78,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "summary judgment"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02237.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Ferrera v K & F Landscaping, Inc.",
+    "citation": "2026 NY Slip Op 02252",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 78,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02252.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Sengupta v County of Nassau",
+    "citation": "2026 NY Slip Op 02299",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 78,
+    "tier": "HIGH",
+    "keywords": [
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02299.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Sanchez-Pesantez v City of New York",
+    "caption": "Sanchez-Pesantez v City of New York",
+    "citation": "2026 NY Slip Op 02223",
+    "slip_op_num": "02223",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 77,
+    "priority_score": 77,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "negligence",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02223.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Russo & Gould, LLP",
+        "attorney_name": "Alexandra L. Alvarez",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Alexandra L. Alvarez",
+    "attorney_email": "aalvarez@russogould.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Hayes v Verizon N.Y. Inc.",
+    "citation": "2026 NY Slip Op 02259",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 77,
+    "tier": "HIGH",
+    "keywords": [
+      "labor law",
+      "construction"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02259.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Matter of Oceanside Dev. Group, LLC v Town of Hempstead",
+    "citation": "2026 NY Slip Op 02273",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 77,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "contract",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02273.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Youssef v City of New York",
+    "citation": "2026 NY Slip Op 02309",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "modified",
+    "score": 77,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02309.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Trs. of Local No. 7 Tile Ind. Welfare Fund v Long Is.",
+    "citation": "2026 NY Slip Op 01978",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 77,
+    "tier": "HIGH",
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_01978.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Oakes v Consolidated Rail Corp.",
+    "citation": "2026 NY Slip Op 01670",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 77,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01670.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Reusing v. Applebaum",
+    "caption": "Reusing v. Applebaum",
+    "citation": "2026 NY Slip Op 50324",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-03-17",
+    "ruling_type": "vacated",
+    "decision_type": "vacated",
+    "score": 76,
+    "priority_score": 76,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Reusing v Applebaum (2026 NY Slip Op 50324(U)) [*1] Reusing v Applebaum 2026 NY Slip Op 50324(U) [88 Misc 3d 131(A)] Decided on March 17, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on March 17, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Tisch, Perez, JJ. 570010/26 Tim Reusing</p><br>\n      \n    \n    <a href=\"/opinion/10840303/reusing-v-applebaum/\">Original document</a>\n  \n\n",
+    "opinion_text": "Reusing v Applebaum (2026 NY Slip Op 50324(U))\n\n\n\n[*1]\n \n \n Reusing v Applebaum \n \n \n 2026 NY Slip Op 50324(U) [88 Misc 3d 131(A)] \n \n \n Decided on March 17, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau\npursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be\npublished in the printed Official Reports. \n \n \n\nDecided on March 17, 2026\n SUPREME COURT, APPELLATE TERM, FIRST\nDEPARTMENT\n\n PRESENT: James, P.J., Tisch, Perez, JJ.\n\n\n\n 570010/26\n\n Tim Reusing, Petitioner-Respondent, \n against Susannah Applebaum f/k/a Susannah Serringer,\nRespondent-Appellant. \n\n\n\n\n Respondent Susannah Applebaum appeals from an order of the Civil Court of the City of\nNew York, New York County (Daniele Chinea, J.), entered September 8, 2025, which granted\npetitioner's motion to dismiss her affirmative defenses, for summary judgment of possession and\nfor a money judgment in the principal sum of $11,622.24, and denied, as moot, respondent's\ncross-motion for discovery and to add the building owner as a necessary party, in a holdover\nsummary proceeding. \n\n\n\n\n Per Curiam. \n Appeal from order (Daniele Chinea, J.), entered September 8, 2025, deemed an appeal from\nthe ensuing final judgment (same court and Judge), entered on or about September 9, 2025, and\nso considered ( see  CPLR 5520 [c]), final judgment affirmed, with $25 costs. \n We agree that respondent Applebaum failed to raise any triable issues of fact on her illusory\ntenancy defense. The record shows, and it is not disputed, that petitioner subleased his stabilized\nManhattan apartment to respondent, a family friend, without permission of the nonparty landlord.\nRespondent was charged the legal rent, which she paid to petitioner; respondent was aware that\nher \"presence in the apartment was in violation\" of petitioner's lease with the landlord;\nrespondent and her son used key cards in the name of others to access the building; and petitioner\nsigned renewal leases dur",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/03/17/reusing_v._applebaum.html",
+    "url": "https://www.courtlistener.com/opinion/10840303/reusing-v-applebaum/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Patel v 80-82 Broadway, LLC",
+    "citation": "2026 NY Slip Op 02162",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "affirmed",
+    "score": 76,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "contract",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02162.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Coimin v City of New York",
+    "citation": "2026 NY Slip Op 02244",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 76,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "personal injury",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02244.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Joyner v National R.R. Passenger Corp.",
+    "citation": "2026 NY Slip Op 02261",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 76,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "personal injury"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02261.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "New Residential Mtge. Loan Trust 2017-1-RPL1 v Hafezi",
+    "citation": "2026 NY Slip Op 02276",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 76,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "summary judgment",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02276.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Total Safety Consulting, LLC v Gray",
+    "citation": "2026 NY Slip Op 02304",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 76,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02304.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Prospect Capital Corp. v Morgan Lewis & Bockius LLP",
+    "caption": "Prospect Capital Corp. v Morgan Lewis & Bockius LLP",
+    "citation": "2026 NY Slip Op 02220",
+    "slip_op_num": "02220",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "malpractice"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02220.shtml",
+    "attorney_firms": [
+      {
+        "attorney_name": "Adam M. Burton",
+        "role": "appellant-respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Adam M. Burton"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Unzain v NW 100 Broadway Prop. Owner, LLC",
+    "caption": "Unzain v NW 100 Broadway Prop. Owner, LLC",
+    "citation": "2026 NY Slip Op 02229",
+    "slip_op_num": "02229",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "contract",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02229.shtml",
+    "attorney_firms": [
+      {
+        "firm": "McCormick & Priore, P.C",
+        "attorney_name": "Steven R. Gustavson",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Steven R. Gustavson",
+    "attorney_email": "sgustavson@mccormickpriore.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Wagner v 55 Tiemann Owners Corp.",
+    "caption": "Wagner v 55 Tiemann Owners Corp.",
+    "citation": "2026 NY Slip Op 02233",
+    "slip_op_num": "02233",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "negligence",
+      "tenant"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02233.shtml",
+    "attorney_firms": [],
+    "needs_enrichment": true,
+    "ruling_direction": "unknown"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Moreno-Santos v Real Bldrs. Inc.",
+    "caption": "Moreno-Santos v Real Bldrs. Inc.",
+    "citation": "2026 NY Slip Op 02158",
+    "slip_op_num": "02158",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02158.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Siegel & Coonerty LLP",
+        "attorney_name": "Michael Peters",
+        "role": "appellant-respondent",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Michael Peters",
+    "attorney_email": "mpeters@siegelandcoonerty.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Slifka v Paul, Weiss, Rifkind, Wharton & Garrison, LLP",
+    "caption": "Slifka v Paul, Weiss, Rifkind, Wharton & Garrison, LLP",
+    "citation": "2026 NY Slip Op 02165",
+    "slip_op_num": "02165",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach",
+      "malpractice",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02165.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Fleischman Bonner & Rocco LLP",
+        "attorney_name": "James P. Bonner",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "James P. Bonner",
+    "attorney_email": "jbonner@fbrllp.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Holness v 421 Kent Dev., LLC",
+    "caption": "Holness v 421 Kent Dev., LLC",
+    "citation": "2026 NY Slip Op 02040",
+    "slip_op_num": "02040",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "labor law",
+      "summary judgment",
+      "construction",
+      "negligence",
+      "indemnity"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02040.shtml",
+    "attorney_firms": [
+      {
+        "firm": "McMahon, Martine & Gallagher, LLP",
+        "attorney_name": "Eartha Abigail JN. Batiste",
+        "role": "appellant-respondent",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Eartha Abigail JN. Batiste",
+    "attorney_email": "ebatiste@mmglawyers.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Hudson ES LLC v First Franklin Fin. Corp.",
+    "caption": "Hudson ES LLC v First Franklin Fin. Corp.",
+    "citation": "2026 NY Slip Op 02041",
+    "slip_op_num": "02041",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 75,
+    "priority_score": 75,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "mortgage",
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02041.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Patterson Belknap Webb & Tyler LLP",
+        "attorney_name": "David S. Kleban",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "David S. Kleban",
+    "attorney_email": "dkleban@pbwt.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Aberbach-Marolda v Cherner",
+    "citation": "2026 NY Slip Op 02087",
+    "slip_op_num": "02087",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "denied",
+    "score": 75,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02087.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "dismissed",
+    "attorney_firms": [
+      {
+        "firm": "Pollack, Pollack, Isaac & DeCicco, LLP",
+        "attorney_name": "Brian J. Isaac",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Brian J. Isaac",
+    "attorney_email": "bji@ppid.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Hellman v Village of Upper Nyack",
+    "citation": "2026 NY Slip Op 02107",
+    "slip_op_num": "02107",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "denied",
+    "score": 75,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "contract",
+      "breach"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02107.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Condon Catina & Mara, PLLC",
+        "attorney_name": "Joshua Annenberg",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "attorney_name": "Joshua Annenberg",
+    "attorney_email": "Joshua@AnnenbergLaw.com"
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Pulaski v New York City Dept. of Educ.",
+    "citation": "2026 NY Slip Op 02214",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 75,
+    "tier": "HIGH",
+    "keywords": [
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02214.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Spitz v NOCO Co.",
+    "citation": "2026 NY Slip Op 01716",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 75,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "lease"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01716.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Ellen's Stardust, Inc. v Getzel, Schiff & Pesce, LLP",
+    "caption": "Ellen's Stardust, Inc. v Getzel, Schiff & Pesce, LLP",
+    "citation": "2026 NY Slip Op 02037",
+    "slip_op_num": "02037",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 74,
+    "priority_score": 74,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "malpractice",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02037.shtml",
+    "attorney_firms": [],
+    "needs_enrichment": true,
+    "ruling_direction": "unknown"
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "McKinney v Rochester Gen. Hosp.",
+    "citation": "2026 NY Slip Op 01713",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 74,
+    "tier": "HIGH",
+    "keywords": [
+      "malpractice",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01713.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Brown v. Broadhurst Willows Apts. LLC",
+    "caption": "Brown v. Broadhurst Willows Apts. LLC",
+    "citation": "2026 NY Slip Op 50355",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-03-20",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 73,
+    "priority_score": 73,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Brown v Broadhurst Willows Apts. LLC (2026 NY Slip Op 50355(U)) [*1] Brown v Broadhurst Willows Apts. LLC 2026 NY Slip Op 50355(U) Decided on March 20, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on March 20, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Tisch, Perez, JJ. 571619/25</p><br>\n      \n    \n    <a href=\"/opinion/10840302/brown-v-broadhurst-willows-apts-llc/\">Original document</a>\n  \n\n",
+    "opinion_text": "Brown v Broadhurst Willows Apts. LLC (2026 NY Slip Op 50355(U))\n\n\n\n[*1]\n \n \n Brown v Broadhurst Willows Apts. LLC \n \n \n 2026 NY Slip Op 50355(U) \n \n \n Decided on March 20, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be published in the printed Official Reports. \n \n \n\nDecided on March 20, 2026\n SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT\n\n PRESENT: James, P.J., Tisch, Perez, JJ.\n\n\n\n 571619/25\n\n Polina Brown, Petitioner-Tenant-Appellant,\n against Broadhurst Willows Apartments LLC, Respondent-Landlord, and Department of Housing Preservation and Development, Respondent. \n\n\n\n\n Petitioner-tenant appeals from so much of an order of the Civil Court of the City of New York, New York County (Alberto Gonzalez, J.), dated May 14, 2025, which, upon dismissal of the petition in a Housing Part proceeding, denied her application for a sealing order. \n\n\n\n\n Per Curiam. \n Order (Alberto Gonzalez, J.), dated May 14, 2025, insofar as appealed from, modified to grant petitioner-tenant's motion to the extent of sealing pages 7 through 40 of NYSCEF Doc. No. 2; as modified, order affirmed, without costs. \n We find, in the exercise of our discretion, that petitioner-tenant established \"good cause\" ( see  NYCRR 216.1 [a]) to seal certain records in this Housing Part (HP) enforcement proceeding. Good cause for a limited sealing order was shown by the threats to petitioner's personal safety made by the illegal occupants/squatters of an adjacent apartment, as reflected in the aforementioned portions of NYSCEF Doc. No. 2. Petitioner's legitimate safety concerns outweigh the public interest in disclosure in this case, to the limited extent indicated, given that these individuals have subsequently been evicted and petitioner discontinued this HP proceeding prior to the service of process upon any respondent, and the documents at issue did not otherwise concern ",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/03/20/brown_v._broadhurst_willows_apts._llc.html",
+    "url": "https://www.courtlistener.com/opinion/10840302/brown-v-broadhurst-willows-apts-llc/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Demianchuk v. Nostrand Photo Lab Inc.",
+    "caption": "Demianchuk v. Nostrand Photo Lab Inc.",
+    "citation": "2026 NY Slip Op 50223",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-02-24",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 73,
+    "priority_score": 73,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Demianchuk v Nostrand Photo Lab Inc. (2026 NY Slip Op 50223(U)) [*1] Demianchuk v Nostrand Photo Lab Inc. 2026 NY Slip Op 50223(U) Decided on February 24, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on February 24, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Brigantti, Alpert, JJ</p><br>\n      \n    \n    <a href=\"/opinion/10800804/demianchuk-v-nostrand-photo-lab-inc/\">Original document</a>\n  \n\n",
+    "opinion_text": "Demianchuk v Nostrand Photo Lab Inc. (2026 NY Slip Op 50223(U))\n\n\n\n[*1]\n \n \n Demianchuk v Nostrand Photo Lab Inc. \n \n \n 2026 NY Slip Op 50223(U) \n \n \n Decided on February 24, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be published in the printed Official Reports. \n \n \n\nDecided on February 24, 2026\n SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT\n\n PRESENT: James, P.J., Brigantti, Alpert, JJ.\n\n\n\n 571673/25\n\n Fedor Demianchuk, Plaintiff-Appellant,\n against Nostrand Photo Lab Inc., Defendant. \n\n\n\n\n Plaintiff appeals from that portion of a judgment of the Small Claims Part of the Civil Court of the City of New York, New York County (Allison R. Greenfield, J.), entered July 1, 2025, after trial, as limited his recovery of damages to the principal sum of $916.55. \n\n\n\n\n Per Curiam. \n Judgment (Allison R. Greenfield, J.), entered July 1, 2025, modified, to increase plaintiff's recovery to the principal sum of $9,926.55, as modified, judgment affirmed, without costs. \n The trial court achieved \"substantial justice\" consistent with substantive law principles ( see  CCA \u00c2\u00a7\u00c2\u00a7 1804, 1807;  see also Williams v Roper , 269 AD2d 125, 126 [2000],  lv dismissed  95 NY2d 898 [2000]) in resolving the liability aspects of this small claims action in plaintiff's favor. A fair interpretation of the evidence supports the finding that defendant-employer failed to pay plaintiff-employee the legal minimum wage for 2023 and 2014, entitling plaintiff to $760.28, plus the sum of $156.27 that had been improperly deducted from plaintiff's pay. \n Plaintiff also established that he is entitled to damages in an amount greater than the $916.55 awarded to him. The record shows that wages for the first 40 hours that plaintiff worked, totaling $560, were improperly withheld.  \n The record further establishes that defendant failed to provide plaintiff with the written no",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/02/24/demianchuk_v._nostrand_photo_lab_inc._1.html",
+    "url": "https://www.courtlistener.com/opinion/10800804/demianchuk-v-nostrand-photo-lab-inc/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "courtlistener_ny",
+    "case_name": "Campbell v. Bharak",
+    "caption": "Campbell v. Bharak",
+    "citation": "2026 NY Slip Op 50224",
+    "court": "Appellate Terms of the Supreme Court of New York",
+    "court_id": "nyappterm",
+    "decision_date": "2026-02-24",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 73,
+    "priority_score": 73,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "snippet": "\n\n\n  \n    \n      \n        <p>Campbell v Bharak (2026 NY Slip Op 50224(U)) [*1] Campbell v Bharak 2026 NY Slip Op 50224(U) Decided on February 24, 2026 Appellate Term, First Department Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00a7 431. This opinion is uncorrected and will not be published in the printed Official Reports. Decided on February 24, 2026 SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT PRESENT: James, P.J., Brigantti, Alpert, JJ. 571686/25 Colin G Campbell, Plaintiff-Respondent</p><br>\n      \n    \n    <a href=\"/opinion/10800805/campbell-v-bharak/\">Original document</a>\n  \n\n",
+    "opinion_text": "Campbell v Bharak (2026 NY Slip Op 50224(U))\n\n\n\n[*1]\n \n \n Campbell v Bharak \n \n \n 2026 NY Slip Op 50224(U) \n \n \n Decided on February 24, 2026 \n \n \n Appellate Term, First Department \n \n \n Published by New York State Law Reporting Bureau pursuant to Judiciary Law \u00c2\u00a7 431. \n \n \n This opinion is uncorrected and will not be published in the printed Official Reports. \n \n \n\nDecided on February 24, 2026\n SUPREME COURT, APPELLATE TERM, FIRST DEPARTMENT\n\n PRESENT: James, P.J., Brigantti, Alpert, JJ.\n\n\n\n 571686/25\n\n  Colin G Campbell, Plaintiff-Respondent, \n against Eyal Bharak, Defendant-Appellant. \n\n\n\n\n Defendant appeals from a judgment of the Small Claims Part of the Civil Court of the City of New York, New York County (Jeffrey S. Zellan, J.), entered January 14, 2025, after trial, in favor of plaintiff in the principal sum of $4,200.00. \n\n\n\n\n Per Curiam. \n Judgment (Jeffrey S. Zellan, J.), entered January 14, 2025, modified, by reducing plaintiff's recovery to the principal sum of $2,100.00, as modified, judgment affirmed, without costs. \n The trial court achieved \"substantial justice\" consistent with substantive law principles ( see  CCA \u00c2\u00a7\u00c2\u00a7 1804, 1807;  see also Williams v Roper , 269 AD2d 125, 126 [2000],  lv dismissed  95 NY2d 898 [2000]) in resolving the liability aspects of this small claims action. A fair interpretation of the evidence supports the court's award returning plaintiff's $2,100 security deposit, since defendant failed to provide plaintiff with an itemized statement detailing the basis for retention of the deposit within 14 days of plaintiff's vacatur of the apartment, as required by General Obligations Law (\"GOL\") \u00c2\u00a7 7-108 [1-a] [e] ( see Urban v Zipper , 241 AD3d 1186, 1187 [2025];  Cohen v Abruzzo , 228 AD3d 724 [2024]). \n However, substantial justice (CCA \u00c2\u00a7 1807) was not done between the parties when the court implicitly awarded plaintiff punitive damages pursuant to GOL \u00c2\u00a7 7-108 [1] [g] ( see e.g., Case v 575 Classon Ave., LLC , 81 Misc 3d 144[A], ",
+    "opinion_html_url": "https://storage.courtlistener.com/html/2026/02/24/campbell_v._bharak_1.html",
+    "url": "https://www.courtlistener.com/opinion/10800805/campbell-v-bharak/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Abuhamdia v New York Presbyt. Hosp.",
+    "caption": "Abuhamdia v New York Presbyt. Hosp.",
+    "citation": "2026 NY Slip Op 02052",
+    "slip_op_num": "02052",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 07, 2026",
+    "ruling_type": "reversed",
+    "decision_type": "reversed",
+    "score": 73,
+    "priority_score": 73,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02052.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Baker & Hostetler LLP",
+        "attorney_name": "Justin A. Guilfoyle",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Justin A. Guilfoyle",
+    "attorney_email": "jguilfoyle@bakerlaw.com"
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Matter of Razzak v Tax Commn. of the City of N.Y.",
+    "citation": "2026 NY Slip Op 02215",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02215.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Berl v CNH Operating, LLC",
+    "citation": "2026 NY Slip Op 02238",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "negligence",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02238.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Brewer v 71 Pilling Project, LLC",
+    "citation": "2026 NY Slip Op 02241",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "modified",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr",
+      "lease"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02241.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Gad v 47-34 Realty Co., LLC",
+    "citation": "2026 NY Slip Op 02254",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "summary judgment",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02254.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Zarr v Lipkin",
+    "citation": "2026 NY Slip Op 02310",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "summary judgment",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02310.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Matter of N.F. v F.S.",
+    "citation": "2026 NY Slip Op 02116",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02116.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Matter of Johnson v Johnson",
+    "citation": "2026 NY Slip Op 01657",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "reversed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01657.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Warnick v Warnick",
+    "citation": "2026 NY Slip Op 01717",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "reversed",
+    "score": 73,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01717.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "ca2_courtlistener",
+    "case_name": "Leadenhall Capital Partners LLP v. Advantage Capital Holdings, LLC",
+    "caption": "Leadenhall Capital Partners LLP v. Advantage Capital Holdings, LLC",
+    "court": "U.S. Court of Appeals, 2nd Circuit",
+    "court_id": "ca2",
+    "decision_date": "2026-03-23",
+    "ruling_type": "decided",
+    "decision_type": "decided",
+    "score": 72,
+    "priority_score": 72,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "Rule 59(e) motion to alter/amend judgment",
+      "Rule 60(b) motion for relief"
+    ],
+    "timing_note": "28 days from entry of judgment \u2014 this window is jurisdictional and cannot be extended",
+    "snippet": "",
+    "url": "https://www.courtlistener.com/opinion/10813544/leadenhall-capital-partners-llp-v-advantage-capital-holdings-llc/",
+    "attorney_name": "",
+    "attorney_email": "",
+    "email": "",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Pelaez v City of New York",
+    "citation": "2026 NY Slip Op 02046",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02046.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Dellatore v City of New York",
+    "citation": "2026 NY Slip Op 02245",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "affirmed",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02245.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Jones v New York City Tr. Auth.",
+    "citation": "2026 NY Slip Op 02260",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02260.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Kaur v Shah",
+    "citation": "2026 NY Slip Op 02263",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02263.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Korduner v County of Nassau",
+    "citation": "2026 NY Slip Op 02264",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "construction",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02264.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Gunn v Levy",
+    "citation": "2026 NY Slip Op 01898",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01898.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Ross v County of Monroe",
+    "citation": "2026 NY Slip Op 01673",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 72,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "breach",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01673.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Shorehaven Homeowners Assn., Inc. v Campbell",
+    "caption": "Shorehaven Homeowners Assn., Inc. v Campbell",
+    "citation": "2026 NY Slip Op 02224",
+    "slip_op_num": "02224",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 71,
+    "priority_score": 71,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "real estate"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02224.shtml",
+    "attorney_firms": [
+      {
+        "firm": "The Law Offices of Ronald Francis",
+        "attorney_name": "Ronald Francis",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Ronald Francis",
+    "attorney_email": "rfrancis@constructionattorney.net"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "T-Mobile USA, Inc. v Broadcom Inc.",
+    "caption": "T-Mobile USA, Inc. v Broadcom Inc.",
+    "citation": "2026 NY Slip Op 02226",
+    "slip_op_num": "02226",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "denied",
+    "decision_type": "denied",
+    "score": 71,
+    "priority_score": 71,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)"
+    ],
+    "keywords": [
+      "contract",
+      "breach",
+      "cplr"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02226.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Hueston Hennigan LLP",
+        "attorney_name": "Alison L. Plessman",
+        "role": "appellant",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "unknown",
+    "attorney_name": "Alison L. Plessman",
+    "attorney_email": "aplessman@hueston.com"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Matter of Barton v New York City Employees Retirement Sys.",
+    "citation": "2026 NY Slip Op 02110",
+    "slip_op_num": "02110",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 8, 2026",
+    "ruling_type": "vacated",
+    "score": 71,
+    "tier": "HIGH",
+    "keywords": [
+      "cplr"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02110.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "attorney_name": "G. Wesley Simpson",
+        "role": "appellant",
+        "source": "nycourts_caption",
+        "firm": "G. Wesley Simpson, P.C."
+      }
+    ],
+    "attorney_name": "G. Wesley Simpson"
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "New Penn Fin., LLC v Dancy",
+    "citation": "2026 NY Slip Op 01975",
+    "slip_op_num": "01975",
+    "court": "Appellate Division, Second Department",
+    "decision_date": "april 1st",
+    "ruling_type": "unknown",
+    "score": 71,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "contract"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_01975.shtml",
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_firms": [
+      {
+        "firm": "Christopher Thompson, Esq.",
+        "attorney_name": "Christopher Thompson",
+        "role": "counsel",
+        "source": "yelp"
+      }
+    ],
+    "attorney_name": "Christopher Thompson",
+    "attorney_email": "ctalawman@aol.com",
+    "phone": "631-983-8830"
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Homestate Asset Mgt., LLC v U.S. Bank N.A.",
+    "citation": "2026 NY Slip Op 01684",
+    "slip_op_num": "01684",
+    "court": "Appellate Division, Fourth Department",
+    "decision_date": "march 20, 2026",
+    "ruling_type": "unknown",
+    "score": 71,
+    "tier": "HIGH",
+    "keywords": [
+      "mortgage",
+      "foreclosure",
+      "contract"
+    ],
+    "procedural_hooks": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_01684.shtml",
+    "needs_enrichment": true,
+    "ruling_direction": "unknown"
+  },
+  {
+    "source": "nycourts_slipop",
+    "case_name": "Kaufman v Starbucks Corp.",
+    "caption": "Kaufman v Starbucks Corp.",
+    "citation": "2026 NY Slip Op 02203",
+    "slip_op_num": "02203",
+    "index_no": "152147/22",
+    "appeal_no": "6339",
+    "court": "Appellate Division of the Supreme Court of the State of New York",
+    "court_id": "nyappdiv",
+    "decision_date": "april 14, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 70,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "Starbucks' SJ motion denied \u2014 affirmed; overcrowding negligence theory survives",
+      "Case proceeds to trial in Supreme Court NY County"
+    ],
+    "timing_note": "Fresh decision \u2014 not yet on CourtListener. Check nycourts.gov for full text.",
+    "snippet": "",
+    "opinion_text": "",
+    "opinion_html_url": "",
+    "url": "https://nycourts.gov/reporter/3dseries/2026/2026_02203.htm",
+    "attorney_name": "",
+    "attorney_email": "julia.audibert@wilsonelser.com",
+    "email": "",
+    "needs_enrichment": false,
+    "keywords": [
+      "negligence",
+      "summary judgment",
+      "premises liability",
+      "personal injury"
+    ],
+    "attorney_firms": [
+      "Starbucks Corp. defense counsel (unidentified)"
+    ],
+    "notes": "Negligence/premises \u2014 Starbucks SJ denial affirmed; trial upcoming. Moderate lead value."
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Hunold v City of New York",
+    "caption": "Hunold v City of New York",
+    "citation": "2026 NY Slip Op 02153",
+    "slip_op_num": "02153",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 70,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02153.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Law Office of Jimmy Wagner",
+        "attorney_name": "Jimmy Wagner",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Jimmy Wagner",
+    "attorney_email": "jimmy013@gmail.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Tineo v Bogart",
+    "caption": "Tineo v Bogart",
+    "citation": "2026 NY Slip Op 02166",
+    "slip_op_num": "02166",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 09, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 70,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02166.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Wiese & Aydiner, PLLC",
+        "attorney_name": "Si Aydiner",
+        "role": "respondent",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "reversed",
+    "attorney_name": "Si Aydiner",
+    "attorney_email": "saydiner@walawny.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Ahdab v New York City Hous. Auth.",
+    "caption": "Ahdab v New York City Hous. Auth.",
+    "citation": "2026 NY Slip Op 02034",
+    "slip_op_num": "02034",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 02, 2026",
+    "ruling_type": "affirmed",
+    "decision_type": "affirmed",
+    "score": 70,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "reargument under CPLR 2221(d)",
+      "appeal to Court of Appeals under CPLR 5601"
+    ],
+    "keywords": [
+      "summary judgment",
+      "negligence",
+      "premises liability"
+    ],
+    "timing_note": "Under CPLR 2221(d), the reargument window runs from service of the order with notice of entry (typically 30 days). If notice of entry has not been served, the clock has not started.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02034.shtml",
+    "attorney_firms": [
+      {
+        "firm": "The Litvak Law Firm",
+        "attorney_name": "Igor Litvak",
+        "role": "appellant",
+        "source": "nycourts_caption"
+      }
+    ],
+    "needs_enrichment": false,
+    "ruling_direction": "affirmed",
+    "attorney_name": "Igor Litvak",
+    "attorney_email": "Igor@LitvakLawNY.com"
+  },
+  {
+    "source": "nycourts_direct",
+    "case_name": "Matter of Lin v Sun",
+    "caption": "Matter of Yuchen Lin v Xu Sun (XS Franchise, L.L.C.)",
+    "citation": "2026 NY Slip Op 02065",
+    "slip_op_num": "02065",
+    "court": "Appellate Division, First Department",
+    "court_id": "nyappdiv",
+    "decision_date": "april 7, 2026",
+    "ruling_type": "modified",
+    "decision_type": "modified",
+    "score": 70,
+    "priority_score": 70,
+    "tier": "HIGH",
+    "procedural_hooks": [
+      "cross-appeal by respondent-appellant on attorneys fees denial",
+      "remaining causes of action (contract, unjust enrichment, promissory estoppel) proceed in Supreme Court"
+    ],
+    "keywords": [
+      "breach of contract",
+      "unjust enrichment",
+      "promissory estoppel",
+      "LLC dissolution",
+      "franchise agreement"
+    ],
+    "timing_note": "Order modified April 7, 2026. Petitioner's breach of contract, unjust enrichment, and promissory estoppel claims survive; case remanded to Supreme Court for further proceedings.",
+    "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02065.shtml",
+    "attorney_firms": [
+      {
+        "firm": "Gajjar Law Firm, P.C",
+        "attorney_name": "Ripal J. Gajjar",
+        "role": "appellant-respondent",
+        "ruling_direction": "unknown",
+        "source": "nycourts_caption_fallback"
+      }
+    ],
+    "needs_enrichment": false,
+    "attorney_email": "info@thhjrlaw.com",
+    "ruling_direction": "unknown",
+    "attorney_name": "Ripal J. Gajjar"
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Matter of State of New York (D.M.)",
+    "citation": "2026 NY Slip Op 02225",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02225.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Foster v Foster",
+    "citation": "2026 NY Slip Op 02038",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "reversed",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02038.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Matter of Parco v Parco",
+    "citation": "2026 NY Slip Op 02274",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "reversed",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02274.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Yau v J&K Pork LLC",
+    "citation": "2026 NY Slip Op 02307",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02307.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad2",
+    "case_name": "Yogesh v Long Is. R.R.",
+    "citation": "2026 NY Slip Op 02308",
+    "court": "Appellate Division, Second Department",
+    "ruling_type": "denied",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02308.shtml",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Matter of Tyeis A. (Thomas A.)",
+    "citation": "2026 NY Slip Op 01904",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "reversed",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01904.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Luca v Luca",
+    "citation": "2026 NY Slip Op 01700",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "reversed",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01700.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad4",
+    "case_name": "Schaefer v Thomas",
+    "citation": "2026 NY Slip Op 01715",
+    "court": "Appellate Division, Fourth Department",
+    "ruling_type": "denied",
+    "score": 70,
+    "tier": "HIGH",
+    "keywords": [
+      "summary judgment",
+      "negligence"
+    ],
+    "url": "https://www.nycourts.gov/reporter/3dseries/2026/2026_01715.htm",
+    "needs_enrichment": true
+  },
+  {
+    "source": "nycourts_ad1",
+    "case_name": "Moreno v XL Ins. Am., Inc.",
+    "citation": "2026 NY Slip Op 02045",
+    "court": "Appellate Division, First Department",
+    "ruling_type": "affirmed",
+    "score": 63,
+    "tier": "HIGH",
+    "keywords": [
+      "insurance",
+      "cplr"
+    ],
+    "url": "https://nycourts.gov/reporter/current/3dseries/2026/2026_02045.shtml",
+    "needs_enrichment": true
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "extraction_date": "2026-04-17",
+  "ad2": {
+    "total": 200,
+    "cases": [
+      {"case_name": "American Tr. Ins. Co. v Hackensack Surgery Ctr., LLC", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02235.shtml", "date": "2026-04", "court": "AD2"},
+      {"case_name": "American Tr. Ins. Co. v MZY Acupuncture, P.C.", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02236.shtml", "date": "2026-04", "court": "AD2"},
+      {"case_name": "Bayview Loan Servicing, LLC v Chechetkin", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02237.shtml", "date": "2026-04", "court": "AD2"},
+      {"case_name": "Berl v CNH Operating, LLC", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02238.shtml", "date": "2026-04", "court": "AD2"},
+      {"case_name": "Boyd v Village of Mamaroneck", "docket_number": "Taylor, J.", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02239.shtml", "date": "2026-04", "court": "AD2"}
+    ]
+  },
+  "ad3": {
+    "total": 86,
+    "cases": [
+      {"case_name": "People v Guerin", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02299.shtml", "date": "2026-04", "court": "AD3"},
+      {"case_name": "People v Diaz", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02300.shtml", "date": "2026-04", "court": "AD3"},
+      {"case_name": "People v Host", "docket_number": "", "slip_opinion": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02301.shtml", "date": "2026-04", "court": "AD3"}
+    ]
+  },
+  "_note": "Placeholder file structure - run full_extract_nycourts.py to populate complete dataset"
+}
